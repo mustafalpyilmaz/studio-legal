@@ -26,7 +26,8 @@ Kalemkalem Pro is a one-time purchase of ₺69,99 in Türkiye, with no subscript
 - More than two habits, and a savings goal.
 
 ## Works with
-- Credit card statement PDFs with text, from any bank in Türkiye.
+- Credit card statement PDFs with text. The reader is built for any bank's layout in Türkiye.
+- Checked with real statements of Garanti BBVA, İş Bankası and Yapı Kredi.
 - Password-protected statement PDFs.
 - PDFs shared from Mail, Files or a bank app.
 - Turkish and English.
@@ -52,7 +53,8 @@ An iPhone with iOS 26 or later.
 
 ## Questions
 **Does Kalemkalem read my bank's statement?**
-Yes, if the statement is a PDF with text. Kalemkalem reads the dates, names, amounts and installment marks of any bank's layout.
+Yes for Garanti BBVA, İş Bankası and Yapı Kredi. Kalemkalem is checked with real statements of these three banks.
+For another bank, the reader is built for any layout with text. Review shows whether its lines add up to the statement total.
 
 **Does Kalemkalem need my bank login?**
 No. Kalemkalem has no account and no bank connection. You import the PDF your bank sends you.
