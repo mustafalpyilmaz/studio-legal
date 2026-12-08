@@ -26,6 +26,11 @@ If it differs, compare the list with your PDF before you tap "Add lines".
 On the Review step, swipe left on the line and tap "Leave out". It moves to "Not added".
 Card payments and lines that are already in Kalemkalem start there.
 
+**Where do I see a whole year?**
+Open the Month tab and tap "Out". The first row opens the year: one bar per month, colored by category.
+Tap a bar to read its month's amount. Tap a category to see its own year and the names that took the most.
+The year needs Kalemkalem Pro.
+
 **How do I restore my purchase?**
 Open the Month tab, tap the gear, then tap "Restore purchase". The Kalemkalem Pro sheet has the same button.
 Use the same Apple Account you bought with.
