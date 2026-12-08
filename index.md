@@ -14,3 +14,4 @@ Privacy policies and support pages for apps by Mustafa Alp Yılmaz.
 - [Echocask](echocask/): [Privacy Policy](echocask/privacy-policy.html), [Support](echocask/support.html)
 - [Facekeep](facekeep/): [Privacy Policy](facekeep/privacy-policy.html), [Support](facekeep/support.html)
 - [Linetake](linetake/): [Privacy Policy](linetake/privacy-policy.html), [Support](linetake/support.html)
+- [Kalemkalem](kalemkalem/): [Privacy Policy](kalemkalem/privacy-policy.html), [Support](kalemkalem/support.html)

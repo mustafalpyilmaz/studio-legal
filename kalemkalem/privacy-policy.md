@@ -1,0 +1,43 @@
+---
+description: "Kalemkalem (\"the app\") is made by Mustafa Alp Yılmaz."
+---
+# Kalemkalem Privacy Policy
+
+Last updated: 2026-12-08
+
+Kalemkalem ("the app") is made by Mustafa Alp Yılmaz.
+
+## Data we collect
+The app collects no data. It has no account, no server and no analytics, and it makes no network request.
+
+## Card statements
+A statement PDF is read on your iPhone. The app keeps the lines it finds: each date, name and amount.
+It keeps the statement date, the due date and the total. It does not keep the PDF.
+
+If the PDF has a password, the app uses it once to open the file. It does not store the password.
+
+The app never asks for a full card number. A card's last 4 digits are optional and stay on your iPhone.
+
+## Data on your device
+The app keeps your lines, cards, categories, recurring items, savings habits, your goal and your things on your iPhone.
+It also keeps the reminder time. Deleting the app removes all of it.
+The CSV export goes only where you send it with the share sheet.
+
+## Purchases
+Purchases are processed by Apple. We do not receive your payment details. Apple's privacy policy applies to purchases: https://www.apple.com/legal/privacy/
+
+## Permissions
+Notifications: the app asks when you turn on "Remind me" for a card. It uses them for card payment reminders only.
+The reminders are scheduled on your iPhone. The app works without them.
+
+## Third parties
+The app does not include third-party analytics, advertising or tracking.
+
+## Children
+The app is not directed at children and does not knowingly collect data from anyone.
+
+## Changes
+If this policy changes, the new version will be posted at this address with a new date.
+
+## Contact
+mustafalpyilmaz0@gmail.com

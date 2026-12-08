@@ -1,0 +1,36 @@
+---
+description: "Kalemkalem is made by Mustafa Alp Yılmaz."
+---
+# Kalemkalem Support
+
+Kalemkalem is made by Mustafa Alp Yılmaz. It runs on an iPhone with iOS 26 or later.
+For help or to report a problem, email mustafalpyilmaz0@gmail.com. Replies come within two business days.
+
+## Common questions
+
+**Which statements can Kalemkalem read?**
+A credit card statement saved as a PDF with text in it, from any bank. Most banks email this PDF each month.
+It cannot read a scan or a photo of a statement. If a PDF is not readable, the app says so and adds nothing.
+
+**The PDF asks for a password. What do I enter?**
+The password your bank set for the statement. The bank's email says what it is.
+The app uses it once to open the file and does not store it.
+
+**What does "Check: Differs" mean?**
+On the Review step, the app adds up the lines it found and compares the sum with the statement total.
+"Matches" means the two are equal. "Differs" shows both sums, so you can see how far apart they are.
+If it differs, compare the list with your PDF before you tap "Add lines".
+
+**How do I leave a line out?**
+On the Review step, swipe left on the line and tap "Leave out". It moves to "Not added".
+Card payments and lines that are already in Kalemkalem start there.
+
+**How do I restore my purchase?**
+Open the Month tab, tap the gear, then tap "Restore purchase". The Kalemkalem Pro sheet has the same button.
+Use the same Apple Account you bought with.
+
+**How do I get a refund?**
+Refunds are handled by Apple: https://reportaproblem.apple.com
+
+**Where is my data stored?**
+On your iPhone. See the privacy policy: https://mustafalpyilmaz.github.io/studio-legal/kalemkalem/privacy-policy.html

@@ -1,0 +1,72 @@
+---
+description: "Kalemkalem is an iPhone app that reads a credit card statement PDF and spreads its installments over the coming months, for card holders in Türkiye."
+---
+# Kalemkalem: credit card statement (ekstre) expenses for iPhone
+
+Kalemkalem is an iPhone app that reads a credit card statement PDF and spreads its installments over the coming months, for card holders in Türkiye.
+
+Card holders in Türkiye pay for most purchases in installments (taksit), across several cards.
+A bank app shows one card at a time. A budget app does not read the statement, so the installments are typed by hand.
+Kalemkalem shows one month's money on one page: income, spending, the cards to pay and what is left.
+
+## What it does
+- Reads a statement PDF (ekstre) on the iPhone and lists its lines for review before they are added.
+- Counts a purchase in 6 installments in 6 months, so next month's page already shows what is owed.
+- Shows each card's statement day, due date and amount to pay, with a reminder before the due date.
+- Takes expenses and income typed by hand. Salary, rent and subscriptions repeat each month.
+- Counts what savings habits keep, such as lunch from home, per month and per year.
+- Exports the lines as a CSV file.
+
+Free: typed lines, recurring items, one card, one statement import and two savings habits.
+
+Kalemkalem Pro is a one-time purchase of ₺69,99 in Türkiye, with no subscription. It adds:
+- Every statement after the first, and every card after the first.
+- Installments ahead: what is owed in each coming month, per card and in total.
+- Things: what a car or a home costs in a year, by month and by category.
+- More than two habits, and a savings goal.
+
+## Works with
+- Credit card statement PDFs with text, from any bank in Türkiye.
+- Password-protected statement PDFs.
+- PDFs shared from Mail, Files or a bank app.
+- Turkish and English.
+
+## What it does not do
+- It does not connect to a bank and has no account.
+- It cannot read a scanned or photographed statement.
+- It reads credit card statements, not bank account statements.
+- It uses one currency, and it does not sync between devices.
+
+## Compared with
+- Ekstrem reads statement PDFs with no login. Its analytics are a paid extra. Kalemkalem spreads installments over the coming months.
+- Ay Sonu reads statement PDFs and also scans Gmail for invoices. Kalemkalem makes no network request.
+- Monay sells statement analysis for $2.99 and a plan at $9.99 a month. Kalemkalem Pro is one purchase.
+- Bütçe+ reads statement PDFs for ₺149,99 a month. Kalemkalem Pro costs ₺69,99 once.
+- HesapKitap reads 5 statements a month for free. Kalemkalem adds card due dates, savings habits and yearly costs of things.
+- Kredi Kartı Takip tracks installments typed by hand for ₺69,90 a month. Kalemkalem reads them from the statement.
+- Taksit Pusulası and Sincap spread installments typed by hand. Kalemkalem reads the statement PDF.
+- Money Manager by Realbyte is a manual tracker with no statement import.
+
+## Requirements
+An iPhone with iOS 26 or later.
+
+## Questions
+**Does Kalemkalem read my bank's statement?**
+Yes, if the statement is a PDF with text. Kalemkalem reads the dates, names, amounts and installment marks of any bank's layout.
+
+**Does Kalemkalem need my bank login?**
+No. Kalemkalem has no account and no bank connection. You import the PDF your bank sends you.
+
+**Does Kalemkalem show what I owe next month?**
+Yes. Kalemkalem counts each installment in its own month and lists recurring items, so a month that has not started shows what is already owed.
+
+**Does my statement leave my iPhone?**
+No. Kalemkalem reads the PDF on the iPhone and makes no network request.
+
+**Can I use Kalemkalem with more than one card?**
+Yes. One card is free, and Kalemkalem Pro adds the others, each with its own due date and reminder.
+
+## Get it
+The App Store link goes here at launch.
+
+[Support](https://mustafalpyilmaz.github.io/studio-legal/kalemkalem/support.html) · [Privacy Policy](https://mustafalpyilmaz.github.io/studio-legal/kalemkalem/privacy-policy.html)
