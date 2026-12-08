@@ -63,6 +63,9 @@ Yes. Kalemkalem counts each installment in its own month and lists recurring ite
 **Does my statement leave my iPhone?**
 No. Kalemkalem reads the PDF on the iPhone and makes no network request.
 
+**Can I move my Kalemkalem data to a new iPhone?**
+Yes. An iPhone backup holds the data, so a new iPhone gets it from the backup or from Quick Start. Kalemkalem does not sync between devices.
+
 **Can I use Kalemkalem with more than one card?**
 Yes. One card is free, and Kalemkalem Pro adds the others, each with its own due date and reminder.
 

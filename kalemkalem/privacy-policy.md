@@ -22,7 +22,8 @@ A card's last 4 digits stay on your iPhone.
 
 ## Data on your device
 The app keeps your lines, cards, categories, recurring items, savings habits, your goal and your things on your iPhone.
-It also keeps the reminder time. Deleting the app removes all of it.
+It also keeps the reminder time. Deleting the app removes all of it from your iPhone.
+If you back up your iPhone, the backup holds this data too, in your iCloud or on your computer. We cannot read a backup.
 The Excel export goes only where you send it with the share sheet.
 
 ## Purchases

@@ -32,5 +32,10 @@ Use the same Apple Account you bought with.
 **How do I get a refund?**
 Refunds are handled by Apple: https://reportaproblem.apple.com
 
+**How do I move my data to a new iPhone?**
+Your iPhone backup holds everything you added to Kalemkalem. Restore the backup on the new iPhone, or use Quick Start when you set it up.
+Kalemkalem does not sync between devices: two iPhones do not share one set of lines.
+Kalemkalem Pro follows your Apple Account. If it is locked on the new iPhone, tap "Restore purchase".
+
 **Where is my data stored?**
-On your iPhone. See the privacy policy: https://mustafalpyilmaz.github.io/studio-legal/kalemkalem/privacy-policy.html
+On your iPhone, and in your iPhone backup if you keep one. See the privacy policy: https://mustafalpyilmaz.github.io/studio-legal/kalemkalem/privacy-policy.html
