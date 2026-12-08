@@ -16,7 +16,9 @@ It keeps the statement date, the due date and the total. It does not keep the PD
 
 If the PDF has a password, the app uses it once to open the file. It does not store the password.
 
-The app never asks for a full card number. A card's last 4 digits are optional and stay on your iPhone.
+The app never asks for a full card number, and it never keeps one.
+If a statement prints its card number, the app keeps the last 4 digits on that card, to find the card at the next import.
+A card's last 4 digits stay on your iPhone.
 
 ## Data on your device
 The app keeps your lines, cards, categories, recurring items, savings habits, your goal and your things on your iPhone.
