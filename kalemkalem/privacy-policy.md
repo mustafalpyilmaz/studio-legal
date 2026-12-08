@@ -21,7 +21,7 @@ The app never asks for a full card number. A card's last 4 digits are optional a
 ## Data on your device
 The app keeps your lines, cards, categories, recurring items, savings habits, your goal and your things on your iPhone.
 It also keeps the reminder time. Deleting the app removes all of it.
-The CSV export goes only where you send it with the share sheet.
+The Excel export goes only where you send it with the share sheet.
 
 ## Purchases
 Purchases are processed by Apple. We do not receive your payment details. Apple's privacy policy applies to purchases: https://www.apple.com/legal/privacy/

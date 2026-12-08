@@ -15,7 +15,7 @@ Kalemkalem shows one month's money on one page: income, spending, the cards to p
 - Shows each card's statement day, due date and amount to pay, with a reminder before the due date.
 - Takes expenses and income typed by hand. Salary, rent and subscriptions repeat each month.
 - Counts what savings habits keep, such as lunch from home, per month and per year.
-- Exports the lines as a CSV file.
+- Exports the lines as an Excel file.
 
 Free: typed lines, recurring items, one card, one statement import and two savings habits.
 
