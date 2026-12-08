@@ -31,6 +31,11 @@ Open the Month tab and tap "Out". The first row opens the year: one bar per mont
 Tap a bar to read its month's amount. Tap a category to see its own year and the names that took the most.
 The year needs Kalemkalem Pro.
 
+**How do I import an Excel file?**
+Open the Month tab, tap the gear, then tap "Import from Excel". The import needs Kalemkalem Pro.
+The file must be in Kalemkalem's template. "Share the empty template" on that sheet gives you the template for free.
+Review shows what the file adds before anything is added, and leaves out a row that is already in the app.
+
 **How do I restore my purchase?**
 Open the Month tab, tap the gear, then tap "Restore purchase". The Kalemkalem Pro sheet has the same button.
 Use the same Apple Account you bought with.

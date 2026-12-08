@@ -15,7 +15,7 @@ Kalemkalem shows one month's money on one page: income, spending, the cards to p
 - Shows each card's statement day, due date and amount to pay, with a reminder before the due date.
 - Takes expenses and income typed by hand. Salary, rent and subscriptions repeat each month.
 - Counts what savings habits keep, such as lunch from home, per month and per year.
-- Exports the lines as an Excel file.
+- Exports everything as an Excel file, in a template it can read back.
 
 Free: typed lines, recurring items, one card, one statement import and two savings habits.
 
@@ -24,6 +24,7 @@ Kalemkalem Pro is a one-time purchase of ₺69,99 in Türkiye, with no subscript
 - Installments ahead: what is owed in each coming month, per card and in total.
 - Things: what a car or a home costs in a year, by month and by category.
 - More than two habits, and a savings goal.
+- Excel import: a file in Kalemkalem's template adds earlier lines, cards and categories.
 
 ## Works with
 - Credit card statement PDFs with text. The reader is built for any bank's layout in Türkiye.

@@ -3,7 +3,7 @@ description: "Kalemkalem (\"the app\") is made by Mustafa Alp Yılmaz."
 ---
 # Kalemkalem Privacy Policy
 
-Last updated: 2026-12-08
+Last updated: 2026-12-09
 
 Kalemkalem ("the app") is made by Mustafa Alp Yılmaz.
 
@@ -24,7 +24,9 @@ A card's last 4 digits stay on your iPhone.
 The app keeps your lines, cards, categories, recurring items, savings habits, your goal and your things on your iPhone.
 It also keeps the reminder time. Deleting the app removes all of it from your iPhone.
 If you back up your iPhone, the backup holds this data too, in your iCloud or on your computer. We cannot read a backup.
+
 The Excel export goes only where you send it with the share sheet.
+An Excel file you import is read on your iPhone. The app keeps the rows it adds and does not keep the file.
 
 ## Purchases
 Purchases are processed by Apple. We do not receive your payment details. Apple's privacy policy applies to purchases: https://www.apple.com/legal/privacy/
