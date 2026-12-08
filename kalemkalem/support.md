@@ -10,7 +10,7 @@ For help or to report a problem, email mustafalpyilmaz0@gmail.com. Replies come 
 
 **Which statements can Kalemkalem read?**
 A credit card statement saved as a PDF with text in it. Most banks email this PDF each month.
-The reader is built for any bank's layout. It is checked with real statements of Garanti BBVA, İş Bankası and Yapı Kredi.
+The reader is built for any bank's layout, and is checked with real statements of Garanti BBVA, İş Bankası and Yapı Kredi.
 It cannot read a scan or a photo of a statement. If a PDF is not readable, the app says so and adds nothing.
 
 **The PDF asks for a password. What do I enter?**
