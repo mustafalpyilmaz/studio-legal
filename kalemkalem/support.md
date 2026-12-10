@@ -32,6 +32,10 @@ If it differs, compare the list with your PDF before you tap "Add lines".
 
 For an account statement, the check follows each row's balance from the one before it. "Differs" names the day where a row may be missing.
 
+**A line has the wrong category. How do I change it?**
+On the Review step, tap the colored category under the line and pick another one. Kalemkalem uses your pick for that merchant from then on.
+A line in "Other" has a name the app does not know. Your pick also goes to that merchant's other lines in "Other".
+
 **How do I leave a line out?**
 On the Review step, swipe left on the line and tap "Leave out". It moves to "Not added".
 Card payments, own transfers, cash taken out and lines that are already in Kalemkalem start there.

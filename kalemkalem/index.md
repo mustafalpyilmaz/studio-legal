@@ -12,6 +12,7 @@ Kalemkalem shows one month's money on one page: income, spending, what is left a
 ## What it does
 - Reads a statement PDF (ekstre) on the iPhone and lists its lines for review before they are added.
 - Reads a bank account's transactions PDF (Hesap Hareketleri): debit card spending, money in and money sent.
+- Sorts each line by its merchant's name into 19 categories, such as groceries, fuel and personal care.
 - Counts a purchase in 6 installments in 6 months, so next month's page already shows what is owed.
 - Shows each card's statement day, due date and amount to pay, with a reminder before the due date.
 - Takes expenses and income typed by hand. Salary, rent and subscriptions repeat each month.
