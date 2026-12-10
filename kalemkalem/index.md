@@ -7,7 +7,7 @@ Kalemkalem is an iPhone app that reads a credit card statement PDF and spreads i
 
 Card holders in Türkiye pay for most purchases in installments (taksit), across several cards.
 A bank app shows one card at a time. A budget app does not read the statement, so the installments are typed by hand.
-Kalemkalem shows one month's money on one page: income, spending, the cards to pay and what is left.
+Kalemkalem shows one month's money on one page: income, spending, what is left and every line.
 
 ## What it does
 - Reads a statement PDF (ekstre) on the iPhone and lists its lines for review before they are added.
