@@ -3,7 +3,7 @@ description: "Kalemkalem (\"the app\") is made by Mustafa Alp Yılmaz."
 ---
 # Kalemkalem Privacy Policy
 
-Last updated: 2026-12-09
+Last updated: 2026-12-10
 
 Kalemkalem ("the app") is made by Mustafa Alp Yılmaz.
 
@@ -20,8 +20,15 @@ The app never asks for a full card number, and it never keeps one.
 If a statement prints its card number, the app keeps the last 4 digits on that card, to find the card at the next import.
 A card's last 4 digits stay on your iPhone.
 
+## Bank account statements
+An account's transactions PDF is read on your iPhone. The app keeps the lines it adds: each date, name and amount.
+It keeps the dates the statement covers and its last balance. It does not keep the PDF.
+
+It keeps the last 4 digits of the account's IBAN, to find the account at the next import. It never keeps the full IBAN.
+The PDF prints the account holder's name. The app reads it to leave out transfers between the holder's own accounts, and does not keep it.
+
 ## Data on your device
-The app keeps your lines, cards, categories, recurring items, savings habits, your goal and your things on your iPhone.
+The app keeps your lines, cards, bank accounts, categories, recurring items, savings habits, your goal and your things on your iPhone.
 It also keeps the reminder time. Deleting the app removes all of it from your iPhone.
 If you back up your iPhone, the backup holds this data too, in your iCloud or on your computer. We cannot read a backup.
 

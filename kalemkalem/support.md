@@ -13,6 +13,14 @@ A credit card statement saved as a PDF with text in it. Most banks email this PD
 The reader is built for any bank's layout, and is checked with real statements of Garanti BBVA, İş Bankası and Yapı Kredi.
 It cannot read a scan or a photo of a statement. If a PDF is not readable, the app says so and adds nothing.
 
+**Can Kalemkalem read my bank account's transactions?**
+Yes. Import the account's transactions PDF (Hesap Hareketleri) the same way as a card statement.
+Debit card spending and money sent become expenses. Money in becomes income, and each line counts in the month of its date.
+Card payments, transfers between your own accounts, cash taken out and fund trades are left out, so nothing counts twice.
+
+The reader is checked with real account statements of Yapı Kredi and VakıfBank.
+The first import makes the account. Rename it in Settings, under Accounts. A second account needs Kalemkalem Pro.
+
 **The PDF asks for a password. What do I enter?**
 The password your bank set for the statement. The bank's email says what it is.
 The app uses it once to open the file and does not store it.
@@ -22,9 +30,11 @@ On the Review step, the app adds up the lines it found and compares the sum with
 "Matches" means the two are equal. "Differs" shows both sums, so you can see how far apart they are.
 If it differs, compare the list with your PDF before you tap "Add lines".
 
+For an account statement, the check follows each row's balance from the one before it. "Differs" names the day where a row may be missing.
+
 **How do I leave a line out?**
 On the Review step, swipe left on the line and tap "Leave out". It moves to "Not added".
-Card payments and lines that are already in Kalemkalem start there.
+Card payments, own transfers, cash taken out and lines that are already in Kalemkalem start there.
 
 **Where do I see a whole year?**
 Open the Month tab and tap "Out". The first row opens the year: one bar per month, colored by category.

@@ -11,16 +11,17 @@ Kalemkalem shows one month's money on one page: income, spending, the cards to p
 
 ## What it does
 - Reads a statement PDF (ekstre) on the iPhone and lists its lines for review before they are added.
+- Reads a bank account's transactions PDF (Hesap Hareketleri): debit card spending, money in and money sent.
 - Counts a purchase in 6 installments in 6 months, so next month's page already shows what is owed.
 - Shows each card's statement day, due date and amount to pay, with a reminder before the due date.
 - Takes expenses and income typed by hand. Salary, rent and subscriptions repeat each month.
 - Counts what savings habits keep, such as lunch from home, per month and per year.
 - Exports everything as an Excel file, in a template it can read back.
 
-Free: typed lines, recurring items, one card, one statement import and two savings habits.
+Free: typed lines, recurring items, one card, one bank account, one statement import and two savings habits.
 
 Kalemkalem Pro is a one-time purchase of ₺69,99 in Türkiye, with no subscription. It adds:
-- Every statement after the first, and every card after the first.
+- Every statement after the first, and every card and bank account after the first.
 - Installments ahead: what is owed in each coming month, per card and in total.
 - Things: what a car or a home costs in a year, by month and by category.
 - More than two habits, and a savings goal.
@@ -29,6 +30,7 @@ Kalemkalem Pro is a one-time purchase of ₺69,99 in Türkiye, with no subscript
 ## Works with
 - Credit card statement PDFs with text. The reader is built for any bank's layout in Türkiye.
 - Checked with real statements of Garanti BBVA, İş Bankası and Yapı Kredi.
+- Bank account transactions PDFs, checked with real ones of Yapı Kredi and VakıfBank.
 - Password-protected statement PDFs.
 - PDFs shared from Mail, Files or a bank app.
 - Turkish and English.
@@ -36,7 +38,6 @@ Kalemkalem Pro is a one-time purchase of ₺69,99 in Türkiye, with no subscript
 ## What it does not do
 - It does not connect to a bank and has no account.
 - It cannot read a scanned or photographed statement.
-- It reads credit card statements, not bank account statements.
 - It uses one currency, and it does not sync between devices.
 
 ## Compared with
@@ -56,6 +57,9 @@ An iPhone with iOS 26 or later.
 **Does Kalemkalem read my bank's statement?**
 Yes for Garanti BBVA, İş Bankası and Yapı Kredi. Kalemkalem is checked with real statements of these three banks.
 For another bank, the reader is built for any layout with text. Review shows whether its lines add up to the statement total.
+
+**Does Kalemkalem read my bank account, not only my card?**
+Yes. Import the account's transactions PDF (Hesap Hareketleri). Card payments and transfers between your own accounts are left out, so nothing counts twice.
 
 **Does Kalemkalem need my bank login?**
 No. Kalemkalem has no account and no bank connection. You import the PDF your bank sends you.
