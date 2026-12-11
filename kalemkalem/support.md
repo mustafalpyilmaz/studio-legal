@@ -42,7 +42,7 @@ Card payments, own transfers, cash taken out and lines that are already in Kalem
 
 **Where do I see where my income came from?**
 Open the Month tab and tap In, or tap "Income by category". The month's income is listed by category, then by source.
-Each income line has a category, such as Salary or Side income. Change it under "Counts as" on the line.
+Each income line has a category, such as Salary or Side income. Tap a source on that page to move all of its lines.
 Add, rename or delete income categories in Settings, under Categories.
 
 **Where do I see a whole year?**
