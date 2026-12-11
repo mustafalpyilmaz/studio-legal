@@ -24,7 +24,6 @@ Free: typed lines, recurring items, one card, one bank account, one statement im
 Kalemkalem Pro is a one-time purchase of ₺69,99 in Türkiye, with no subscription. It adds:
 - Every statement after the first, and every card and bank account after the first.
 - Installments ahead: what is owed in each coming month, per card and in total.
-- Things: what a car or a home costs in a year, by month and by category.
 - More than two habits, and a savings goal.
 - Excel import: a file in Kalemkalem's template adds earlier lines, cards and categories.
 
@@ -46,7 +45,7 @@ Kalemkalem Pro is a one-time purchase of ₺69,99 in Türkiye, with no subscript
 - Ay Sonu reads statement PDFs and also scans Gmail for invoices. Kalemkalem makes no network request.
 - Monay sells statement analysis for $2.99 and a plan at $9.99 a month. Kalemkalem Pro is one purchase.
 - Bütçe+ reads statement PDFs for ₺149,99 a month. Kalemkalem Pro costs ₺69,99 once.
-- HesapKitap reads 5 statements a month for free. Kalemkalem adds card due dates, savings habits and yearly costs of things.
+- HesapKitap reads 5 statements a month for free. Kalemkalem adds card due dates and savings habits.
 - Kredi Kartı Takip tracks installments typed by hand for ₺69,90 a month. Kalemkalem reads them from the statement.
 - Taksit Pusulası and Sincap spread installments typed by hand. Kalemkalem reads the statement PDF.
 - Money Manager by Realbyte is a manual tracker with no statement import.
