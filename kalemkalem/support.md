@@ -45,6 +45,10 @@ Open the Month tab and tap In, or tap "Income by category". The month's income i
 Each income line has a category, such as Salary or Side income. Tap a source on that page to move all of its lines.
 Add, rename or delete income categories in Settings, under Categories.
 
+**Where are my rules?**
+Open Settings, then Rules. A rule puts every line with a name in one category, and wins over Kalemkalem's own words.
+Tap a rule to change its category, or swipe left to delete it. Tap + to add a rule for a name.
+
 **Where do I see a whole year?**
 Open the Month tab and tap "2026, month by month" under the bar of categories. The year shows one bar per month, colored by category.
 Tap a bar to read its month's amount. Tap a category to see its own year and the names that took the most.
