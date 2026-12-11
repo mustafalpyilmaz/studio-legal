@@ -41,8 +41,9 @@ On the Review step, swipe left on the line and tap "Leave out". It moves to "Not
 Card payments, own transfers, cash taken out and lines that are already in Kalemkalem start there.
 
 **Where do I see where my income came from?**
-Open the Month tab and tap In, or tap "Income by source". The month's income is listed by line name, largest first.
-A name printed on a statement and the same name typed by hand count as one source.
+Open the Month tab and tap In, or tap "Income by category". The month's income is listed by category, then by source.
+Each income line has a category, such as Salary or Side income. Change it under "Counts as" on the line.
+Add, rename or delete income categories in Settings, under Categories.
 
 **Where do I see a whole year?**
 Open the Month tab and tap "2026, month by month" under the bar of categories. The year shows one bar per month, colored by category.
