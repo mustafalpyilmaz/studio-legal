@@ -40,6 +40,10 @@ A line in "Other" has a name the app does not know. Your pick also goes to that 
 On the Review step, swipe left on the line and tap "Leave out". It moves to "Not added".
 Card payments, own transfers, cash taken out and lines that are already in Kalemkalem start there.
 
+**Where do I see where my income came from?**
+Open the Month tab and tap In, or tap "Income by source". The month's income is listed by line name, largest first.
+A name printed on a statement and the same name typed by hand count as one source.
+
 **Where do I see a whole year?**
 Open the Month tab and tap "2026, month by month" under the bar of categories. The year shows one bar per month, colored by category.
 Tap a bar to read its month's amount. Tap a category to see its own year and the names that took the most.
