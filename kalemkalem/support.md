@@ -54,6 +54,11 @@ Open the Month tab and tap "2026, month by month" under the bar of categories. T
 Tap a bar to read its month's amount. Tap a category to see its own year and the names that took the most.
 The year needs Kalemkalem Pro.
 
+**Where do I see which day I spend the most?**
+Open the Month tab and tap "Spending stats". The page covers the 12 months that end with the month shown.
+It names the weekday with the most out, the largest day and line, and the names that took the most.
+Rent and other recurring items are left out. The page needs 20 expense lines and Kalemkalem Pro.
+
 **How do I import an Excel file?**
 Open the Month tab, tap the gear, then tap "Import from Excel". The import needs Kalemkalem Pro.
 The file must be in Kalemkalem's template. "Share the empty template" on that sheet gives you the template for free.
