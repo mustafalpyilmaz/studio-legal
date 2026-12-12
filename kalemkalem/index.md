@@ -13,6 +13,7 @@ Kalemkalem shows one month's money on one page: income, spending, what is left a
 - Reads a statement PDF (ekstre) on the iPhone and lists its lines for review before they are added.
 - Reads a bank account's transactions PDF (Hesap Hareketleri): debit card spending, money in and money sent.
 - Sorts each line by its merchant's name into 19 categories, such as groceries, fuel and personal care.
+  It knows over 1,300 chains and trades in Türkiye, uses no AI and makes no network request.
 - Counts a purchase in 6 installments in 6 months, so next month's page already shows what is owed.
 - Shows each card's statement day, due date and amount to pay, with a reminder before the due date.
 - Takes expenses and income typed by hand. Salary, rent and subscriptions repeat each month.
@@ -24,6 +25,8 @@ Free: typed lines, recurring items, one card, one bank account, one statement im
 Kalemkalem Pro is a one-time purchase of ₺69,99 in Türkiye, with no subscription. It adds:
 - Every statement after the first, and every card and bank account after the first.
 - Installments ahead: what is owed in each coming month, per card and in total.
+- The year: spending per month by category, and each category's year.
+- Spending stats: the weekday with the most out, the largest day and the shops that took the most.
 - More than two habits, and a savings goal.
 - Excel import: a file in Kalemkalem's template adds earlier lines, cards and categories.
 
