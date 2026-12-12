@@ -1,9 +1,15 @@
 ---
-description: "For help or to report a problem, email mustafalpyilmaz0@gmail.com."
+layout: doc
+title: Linetake Support
+description: For help or to report a problem, email hello@malpystudio.com.
+slug: linetake
+brand: Linetake
+permalink: "/linetake/support"
+product: true
 ---
 # Linetake Support
 
-For help or to report a problem, email mustafalpyilmaz0@gmail.com. Replies come within two business days.
+For help or to report a problem, email <hello@malpystudio.com>. Replies come within two business days.
 
 ## Common questions
 
@@ -26,4 +32,4 @@ No. The session window asks for the folder again. Choose it, and Linetake reads 
 Refunds are handled by Apple: https://reportaproblem.apple.com
 
 **Where is my data stored?**
-On your Mac. See the privacy policy: https://mustafalpyilmaz.github.io/studio-legal/linetake/privacy-policy.html
+On your Mac. See the privacy policy: https://malpystudio.com/linetake/privacy-policy

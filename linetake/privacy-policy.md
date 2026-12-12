@@ -1,5 +1,11 @@
 ---
-description: "Linetake (\"the app\") is made by Mustafa Alp Yılmaz."
+layout: doc
+title: Linetake Privacy Policy
+description: Linetake ("the app") is made by Mustafa Alp Yılmaz.
+slug: linetake
+brand: Linetake
+permalink: "/linetake/privacy-policy"
+product: true
 ---
 # Linetake Privacy Policy
 
@@ -35,4 +41,4 @@ The app is not directed at children and does not knowingly collect data from any
 If this policy changes, the new version will be posted at this address with a new date.
 
 ## Contact
-mustafalpyilmaz0@gmail.com
+<hello@malpystudio.com>

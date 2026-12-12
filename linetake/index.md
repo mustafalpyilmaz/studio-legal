@@ -1,5 +1,23 @@
 ---
-description: "Linetake is a voice over recorder for Mac that records a script line by line, one named WAV per line, for voice actors."
+layout: product
+title: 'Linetake: voice over recorder for Mac'
+description: Linetake is a voice over recorder for Mac that records a script line
+  by line, one named WAV per line, for voice actors.
+slug: linetake
+brand: Linetake
+lang: en
+kind: Mac app
+summary: Records a script line by line, one named WAV file per line. For voice actors.
+meta: Mac App Store · Free for 20 lines per script, Pro $4.99 once
+colour: "#E5484D"
+ink: "#111111"
+launched: 
+store: 
+phrase: Voice over recorder for Mac
+facts:
+- Mac, macOS 26 or later
+- Mac App Store
+- Free for 20 lines per script, Pro $4.99 once
 ---
 # Linetake: voice over recorder for Mac
 
@@ -70,6 +88,6 @@ Yes, with Linetake Pro. Hands-free mode starts a take when you speak and moves t
 ## Get it
 Linetake is coming to the Mac App Store. The store link goes here at launch.
 
-[Email this link to my Mac](mailto:?subject=Linetake%20for%20Mac&body=https://mustafalpyilmaz.github.io/studio-legal/linetake/)
+[Email this link to my Mac](mailto:?subject=Linetake%20for%20Mac&body=https://malpystudio.com/linetake/)
 
-[Support](https://mustafalpyilmaz.github.io/studio-legal/linetake/support.html) · [Privacy Policy](https://mustafalpyilmaz.github.io/studio-legal/linetake/privacy-policy.html)
+[Support](https://malpystudio.com/linetake/support) · [Privacy Policy](https://malpystudio.com/linetake/privacy-policy)
