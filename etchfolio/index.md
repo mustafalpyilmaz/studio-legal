@@ -1,5 +1,22 @@
 ---
-description: "Etchfolio is a Mac app that shows LightBurn, SVG, DXF, PDF and AI files as thumbnails for laser engravers."
+layout: product
+title: Etchfolio
+description: Etchfolio is a Mac app that shows LightBurn, SVG, DXF, PDF and AI files
+  as thumbnails for laser engravers.
+slug: etchfolio
+brand: Etchfolio
+lang: en
+kind: Mac app
+summary: Shows LightBurn, SVG, DXF, PDF and AI files as thumbnails. For laser engravers.
+meta: Mac App Store · Free to browse, unlock $2.99 once
+colour: "#D9541E"
+ink: "#111111"
+launched: 
+store: 
+facts:
+- Mac, macOS 26 or later
+- Mac App Store
+- Free to browse, unlock $2.99 once
 ---
 # Etchfolio
 
@@ -55,4 +72,4 @@ No. Etchfolio reads design files and never writes to them. A PDF catalog is save
 ## Get it
 Etchfolio is coming to the Mac App Store. The store link goes here at launch.
 
-[Support](support.html) · [Privacy Policy](privacy-policy.html)
+[Support](support) · [Privacy Policy](privacy-policy)

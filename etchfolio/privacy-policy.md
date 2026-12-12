@@ -1,5 +1,11 @@
 ---
-description: "Etchfolio (\"the app\") is made by Mustafa Alp Yılmaz."
+layout: doc
+title: Etchfolio Privacy Policy
+description: Etchfolio ("the app") is made by Mustafa Alp Yılmaz.
+slug: etchfolio
+brand: Etchfolio
+permalink: "/etchfolio/privacy-policy"
+product: true
 ---
 # Etchfolio Privacy Policy
 
@@ -33,4 +39,4 @@ The app is not directed at children and does not knowingly collect data from any
 If this policy changes, the new version will be posted at this address with a new date.
 
 ## Contact
-mustafalpyilmaz0@gmail.com
+<hello@malpystudio.com>

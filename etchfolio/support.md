@@ -1,11 +1,17 @@
 ---
-description: "Etchfolio is made by Mustafa Alp Yılmaz."
+layout: doc
+title: Etchfolio Support
+description: Etchfolio is made by Mustafa Alp Yılmaz.
+slug: etchfolio
+brand: Etchfolio
+permalink: "/etchfolio/support"
+product: true
 ---
 # Etchfolio Support
 
 Etchfolio is made by Mustafa Alp Yılmaz. It needs macOS 26 or later.
 
-Email questions and problems to mustafalpyilmaz0@gmail.com. Replies come within two business days.
+Email questions and problems to <hello@malpystudio.com>. Replies come within two business days.
 
 ## Common questions
 
@@ -23,4 +29,4 @@ Its drive is not connected, or the folder was deleted or moved to the Trash. Con
 Refunds are handled by Apple: https://reportaproblem.apple.com
 
 **Where is my data stored?**
-On your Mac. See the privacy policy: https://mustafalpyilmaz.github.io/studio-legal/etchfolio/privacy-policy.html
+On your Mac. See the privacy policy: https://malpystudio.com/etchfolio/privacy-policy
