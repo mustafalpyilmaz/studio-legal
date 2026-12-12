@@ -1,5 +1,24 @@
 ---
-description: "Inkhaul is a Mac app that moves Samsung Notes into Apple Notes in bulk for people switching from a Galaxy to an iPhone."
+layout: product
+title: 'Transfer Samsung Notes to iPhone and Apple Notes: Inkhaul for Mac'
+description: Inkhaul is a Mac app that moves Samsung Notes into Apple Notes in bulk
+  for people switching from a Galaxy to an iPhone.
+slug: inkhaul
+brand: Inkhaul
+lang: en
+kind: Mac app
+summary: Moves Samsung Notes into Apple Notes in bulk. For people switching from a
+  Galaxy to an iPhone.
+meta: Mac App Store · Free for 10 notes, unlock $2.99 once
+colour: "#7A3E9D"
+ink: "#FFFFFF"
+launched: 
+store: 
+phrase: Transfer Samsung Notes to iPhone and Apple Notes
+facts:
+- Mac, macOS 26 or later
+- Mac App Store
+- Free for 10 notes, unlock $2.99 once
 ---
 # Transfer Samsung Notes to iPhone and Apple Notes: Inkhaul for Mac
 
@@ -80,8 +99,8 @@ Yes. Reading and previewing notes is free, and so is importing the first 10.
 ## Get it
 Inkhaul is coming to the Mac App Store. The store link goes here at launch.
 
-[Email me when Inkhaul is out](mailto:mustafalpyilmaz0@gmail.com?subject=Inkhaul%20waitlist&body=Please%20email%20me%20when%20Inkhaul%20is%20on%20the%20Mac%20App%20Store.)
+[Email me when Inkhaul is out](mailto:hello@malpystudio.com?subject=Inkhaul%20waitlist&body=Please%20email%20me%20when%20Inkhaul%20is%20on%20the%20Mac%20App%20Store.)
 
-[Email this link to my Mac](mailto:?subject=Inkhaul%20for%20Mac&body=https://mustafalpyilmaz.github.io/studio-legal/inkhaul/)
+[Email this link to my Mac](mailto:?subject=Inkhaul%20for%20Mac&body=https://malpystudio.com/inkhaul/)
 
-[Support](support.html) · [Privacy Policy](privacy-policy.html)
+[Support](support) · [Privacy Policy](privacy-policy)

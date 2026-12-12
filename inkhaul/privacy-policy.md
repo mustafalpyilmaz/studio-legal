@@ -1,5 +1,11 @@
 ---
-description: "Inkhaul (\"the app\") is made by Mustafa Alp Yılmaz."
+layout: doc
+title: Inkhaul Privacy Policy
+description: Inkhaul ("the app") is made by Mustafa Alp Yılmaz.
+slug: inkhaul
+brand: Inkhaul
+permalink: "/inkhaul/privacy-policy"
+product: true
 ---
 # Inkhaul Privacy Policy
 
@@ -34,4 +40,4 @@ The app is not directed at children and does not knowingly collect data from any
 If this policy changes, the new version will be posted at this address with a new date.
 
 ## Contact
-mustafalpyilmaz0@gmail.com
+<hello@malpystudio.com>
