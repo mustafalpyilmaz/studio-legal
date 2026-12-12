@@ -1,0 +1,9 @@
+---
+layout: default
+---
+{%- if page.product %}
+<div class="crumb"><a href="{{ '/' | append: page.slug | append: '/' | relative_url | escape }}">{{ page.brand | escape }}</a></div>
+{%- endif %}
+<div class="prose doc">
+{{ content }}
+</div>

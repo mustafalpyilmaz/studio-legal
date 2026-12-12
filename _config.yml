@@ -1,4 +1,33 @@
-title: Mustafa Alp Yılmaz
-theme: jekyll-theme-primer
+# The frame of malpystudio.com. publish_legal.sh copies this folder into the studio-legal repo, beside each app's legal pages.
+# Cloudflare Workers Builds runs bundle install, bundle exec jekyll build and npx wrangler deploy on each push.
+# The site address below is the one place it is written. publish_legal.sh, config.py and the StudioLegal tests read it.
+title: Malpy Studio
+url: https://malpystudio.com
+baseurl: ""
+lang: en
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
 plugins:
   - jekyll-sitemap
+  - jekyll-default-layout
+  - jekyll-optional-front-matter
+exclude:
+  - README.md
+  - vendor
+  - Gemfile
+  - Gemfile.lock
+  - .ruby-version
+  - wrangler.jsonc
+languages:
+  tr:
+    name: Türkçe
+    badge: App Store'dan indirin
+    later: App Store bağlantısı çıkışta buraya eklenir.
+    shop: Mağazadan satın alın
+  en:
+    name: English
+    badge: Download on the App Store
+    later: The App Store link goes here at launch.
+    shop: Buy from the shop

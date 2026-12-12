@@ -1,0 +1,11 @@
+// Cloudflare Workers Builds deploys the Jekyll output in _site as static assets, with no Worker code.
+// The name must match the Worker's name in the Cloudflare dashboard, or the deploy fails.
+{
+  "name": "studio-legal",
+  "compatibility_date": "2026-12-13",
+  "assets": {
+    "directory": "./_site",
+    "not_found_handling": "404-page",
+    "html_handling": "auto-trailing-slash"
+  }
+}

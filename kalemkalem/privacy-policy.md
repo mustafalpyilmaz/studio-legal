@@ -1,5 +1,11 @@
 ---
-description: "Kalemkalem (\"the app\") is made by Mustafa Alp Yılmaz."
+layout: doc
+title: Kalemkalem Privacy Policy
+description: Kalemkalem ("the app") is made by Mustafa Alp Yılmaz.
+slug: kalemkalem
+brand: Kalemkalem
+permalink: "/kalemkalem/privacy-policy"
+product: true
 ---
 # Kalemkalem Privacy Policy
 
@@ -52,4 +58,4 @@ The app is not directed at children and does not knowingly collect data from any
 If this policy changes, the new version will be posted at this address with a new date.
 
 ## Contact
-mustafalpyilmaz0@gmail.com
+<hello@malpystudio.com>

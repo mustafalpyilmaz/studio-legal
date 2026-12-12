@@ -1,10 +1,16 @@
 ---
-description: "Kalemkalem is made by Mustafa Alp Yılmaz."
+layout: doc
+title: Kalemkalem Support
+description: Kalemkalem is made by Mustafa Alp Yılmaz.
+slug: kalemkalem
+brand: Kalemkalem
+permalink: "/kalemkalem/support"
+product: true
 ---
 # Kalemkalem Support
 
 Kalemkalem is made by Mustafa Alp Yılmaz. It runs on an iPhone with iOS 26 or later.
-For help or to report a problem, email mustafalpyilmaz0@gmail.com. Replies come within two business days.
+For help or to report a problem, email <hello@malpystudio.com>. Replies come within two business days.
 
 ## Common questions
 
@@ -77,4 +83,4 @@ Kalemkalem does not sync between devices: two iPhones do not share one set of li
 Kalemkalem Pro follows your Apple Account. If it is locked on the new iPhone, tap "Restore purchase".
 
 **Where is my data stored?**
-On your iPhone, and in your iPhone backup if you keep one. See the privacy policy: https://mustafalpyilmaz.github.io/studio-legal/kalemkalem/privacy-policy.html
+On your iPhone, and in your iPhone backup if you keep one. See the privacy policy: https://malpystudio.com/kalemkalem/privacy-policy

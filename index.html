@@ -1,0 +1,40 @@
+---
+layout: default
+title: Malpy Studio
+description: Software made in Türkiye by Mustafa Alp Yılmaz.
+---
+{%- comment -%}
+A product is listed once its first language's page has a store or shop link. Pages without one stay published but unlisted.
+publish_legal.sh refuses a store or shop link without a launched date, so every listed product sorts by date, newest first.
+{%- endcomment -%}
+{%- assign pages = site.pages | where: "layout", "product" | sort: "launched", "last" | reverse -%}
+{%- capture rows -%}
+{%- for p in pages -%}
+  {%- assign depth = p.url | split: "/" | size -%}
+  {%- if depth == 2 and p.store or depth == 2 and p.shop -%}
+  {%- assign icon_path = "/" | append: p.slug | append: "/icon.png" -%}
+  {%- assign icon = site.static_files | where: "path", icon_path | first %}
+<a class="prod" href="{{ p.url | relative_url }}" style="--p:{{ p.colour | escape }};--p-ink:{{ p.ink | escape }}">
+  {%- if icon %}
+  <img src="{{ icon_path | relative_url }}" alt="" width="72" height="72">
+  {%- else %}
+  <div class="tile"></div>
+  {%- endif %}
+  <div>
+    <h3 class="name"><span class="mark">{{ p.brand | escape }}</span></h3>
+    <div class="what">{{ p.summary | escape }}</div>
+    <div class="meta">{{ p.kind | escape }} · {{ p.meta | escape }}</div>
+  </div>
+  <span class="go">Details →</span>
+</a>
+  {%- endif -%}
+{%- endfor -%}
+{%- endcapture -%}
+<h1 class="studio">Malpy Studio</h1>
+<p class="lede">Software made in Türkiye by Mustafa Alp Yılmaz.</p>
+<h2 class="label">Products</h2>
+{%- if rows == "" %}
+<p class="empty">No products on sale yet.</p>
+{%- else %}
+{{ rows }}
+{%- endif %}

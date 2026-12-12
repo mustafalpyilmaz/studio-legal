@@ -1,85 +1,121 @@
 ---
-description: "Kalemkalem is an iPhone app that reads a credit card statement PDF and spreads its installments over the coming months, for card holders in Türkiye."
+layout: product
+title: 'Kalemkalem: iPhone için kredi kartı ekstresi ve harcama takibi'
+description: Kalemkalem, kredi kartı ekstresi PDF'ini iPhone'da okuyan ve taksitleri
+  gelecek aylara yayan bir iPhone uygulamasıdır.
+slug: kalemkalem
+brand: Kalemkalem
+lang: tr
+kind: iPhone app
+summary: Reads a credit card statement PDF and spreads its installments over the coming
+  months. For card holders in Türkiye.
+meta: App Store in Türkiye · Free download, Pro ₺69,99 once
+colour: "#E4F531"
+ink: "#0C0C0C"
+launched: 
+store: 
+phrase: iPhone için kredi kartı ekstresi ve harcama takibi
+facts:
+- iPhone, iOS 26 ve sonrası
+- Türkiye App Store
+- Ücretsiz indirme, Pro ₺69,99 tek seferlik
+shots:
+- file: 1-month-filled.png
+  alt: Aralık ayının sayfası
+  width: 460
+  height: 1000
+- file: 2-import-review.png
+  alt: Ekstre okuma
+  width: 460
+  height: 1000
+- file: 3-cards-list.png
+  alt: Kartlar ve taksitler
+  width: 460
+  height: 1000
+- file: 4-stats-filled.png
+  alt: Harcama istatistikleri
+  width: 460
+  height: 1000
 ---
-# Kalemkalem: credit card statement (ekstre) expenses for iPhone
+# Kalemkalem: iPhone için kredi kartı ekstresi ve harcama takibi
 
-Kalemkalem is an iPhone app that reads a credit card statement PDF and spreads its installments over the coming months, for card holders in Türkiye.
+Kalemkalem, kredi kartı ekstresi PDF'ini iPhone'da okuyan ve taksitleri gelecek aylara yayan bir iPhone uygulamasıdır. Türkiye'deki kart sahipleri için yapıldı.
 
-Card holders in Türkiye pay for most purchases in installments (taksit), across several cards.
-A bank app shows one card at a time. A budget app does not read the statement, so the installments are typed by hand.
-Kalemkalem shows one month's money on one page: income, spending, what is left and every line.
+Türkiye'de alışverişlerin çoğu birkaç kartta taksitle ödenir.
+Banka uygulaması bir seferde tek kartı gösterir. Çoğu bütçe uygulamasında kalemler ve taksitler elle yazılır.
+Kalemkalem bir ayın parasını tek sayfada gösterir: gelir, gider, kalan ve her kalem.
 
-## What it does
-- Reads a statement PDF (ekstre) on the iPhone and lists its lines for review before they are added.
-- Reads a bank account's transactions PDF (Hesap Hareketleri): debit card spending, money in and money sent.
-- Sorts each line by its merchant's name into 19 categories, such as groceries, fuel and personal care.
-  It knows over 1,300 chains and trades in Türkiye, uses no AI and makes no network request.
-- Counts a purchase in 6 installments in 6 months, so next month's page already shows what is owed.
-- Shows each card's statement day, due date and amount to pay, with a reminder before the due date.
-- Takes expenses and income typed by hand. Salary, rent and subscriptions repeat each month.
-- Counts what savings habits keep, such as lunch from home, per month and per year.
-- Exports everything as an Excel file, in a template it can read back.
+## Ne yapar
+- Ekstre PDF'ini iPhone'da okur ve kalemleri eklemeden önce listeler.
+- Banka hesabının hesap hareketleri PDF'ini okur: banka kartı harcamaları, gelen ve giden para.
+- Her kalemi işyerinin adından 19 kategoriden birine koyar. Türkiye'deki 1.300'den fazla zinciri ve işyeri türünü tanır, yapay zekâ kullanmaz, internete bağlanmaz.
+- 6 taksitli bir alışverişi 6 aya yazar. Gelecek ayın sayfası borcu şimdiden gösterir.
+- Her kartın hesap kesim gününü, son ödeme tarihini ve ödenecek tutarı gösterir. Son ödeme tarihinden önce hatırlatır.
+- Elle yazılan gider ve gelirleri de alır. Maaş, kira ve abonelikler her ay tekrarlanır.
+- Evden öğle yemeği gibi birikim alışkanlıklarının ayda ve yılda ne kazandırdığını sayar.
+- Her şeyi, geri okuyabildiği bir şablonla Excel dosyasına aktarır.
 
-Free: typed lines, recurring items, one card, one bank account, one statement import and two savings habits.
+## Kalemkalem Pro, ₺69,99 tek seferlik
+Ücretsiz sürüm: elle yazılan kalemler, düzenli kalemler, bir kart, bir banka hesabı, bir ekstre ve iki birikim alışkanlığı. Pro bunlara ekler:
+- İlkinden sonraki her ekstre, her kart ve her banka hesabı.
+- Gelecek taksitler: önümüzdeki her ay, kart kart ve toplamda borç.
+- Yıl: kategoriye göre aylık harcama ve her kategorinin yılı.
+- Harcama istatistikleri: en çok harcanan gün, en büyük gün ve en çok harcanan yerler.
+- İkiden fazla alışkanlık ve birikim hedefi.
+- Excel'den içe aktarma: Kalemkalem şablonundaki bir dosya önceki kalemleri, kartları ve kategorileri ekler.
 
-Kalemkalem Pro is a one-time purchase of ₺69,99 in Türkiye, with no subscription. It adds:
-- Every statement after the first, and every card and bank account after the first.
-- Installments ahead: what is owed in each coming month, per card and in total.
-- The year: spending per month by category, and each category's year.
-- Spending stats: the weekday with the most out, the largest day and the shops that took the most.
-- More than two habits, and a savings goal.
-- Excel import: a file in Kalemkalem's template adds earlier lines, cards and categories.
+Tek seferlik satın alma. Abonelik yok.
 
-## Works with
-- Credit card statement PDFs with text. The reader is built for any bank's layout in Türkiye.
-- Checked with real statements of Garanti BBVA, İş Bankası and Yapı Kredi.
-- Bank account transactions PDFs, checked with real ones of Yapı Kredi and VakıfBank.
-- Password-protected statement PDFs.
-- PDFs shared from Mail, Files or a bank app.
-- Turkish and English.
+## Neyle çalışır
+- Metin içeren kredi kartı ekstresi PDF'leri. Okuyucu tek bir bankaya göre yazılmadı.
+- Garanti BBVA, İş Bankası ve Yapı Kredi'nin gerçek ekstreleriyle denendi.
+- Banka hesabı hareketleri PDF'leri. Yapı Kredi ve VakıfBank'ın gerçek PDF'leriyle denendi.
+- Parolalı ekstre PDF'leri.
+- Mail, Dosyalar ya da bir banka uygulamasından paylaşılan PDF'ler.
+- Türkçe ve İngilizce.
 
-## What it does not do
-- It does not connect to a bank and has no account.
-- It cannot read a scanned or photographed statement.
-- It uses one currency, and it does not sync between devices.
+## Ne yapmaz
+- Bankaya bağlanmaz ve hesap açmanız gerekmez.
+- Taranmış ya da fotoğrafı çekilmiş ekstreyi okuyamaz.
+- Tek para birimi kullanır ve cihazlar arasında eşzamanlama yapmaz.
 
-## Compared with
-- Ekstrem reads statement PDFs with no login. Its analytics are a paid extra. Kalemkalem spreads installments over the coming months.
-- Ay Sonu reads statement PDFs and also scans Gmail for invoices. Kalemkalem makes no network request.
-- Monay sells statement analysis for $2.99 and a plan at $9.99 a month. Kalemkalem Pro is one purchase.
-- Bütçe+ reads statement PDFs for ₺149,99 a month. Kalemkalem Pro costs ₺69,99 once.
-- HesapKitap reads 5 statements a month for free. Kalemkalem adds card due dates and savings habits.
-- Kredi Kartı Takip tracks installments typed by hand for ₺69,90 a month. Kalemkalem reads them from the statement.
-- Taksit Pusulası and Sincap spread installments typed by hand. Kalemkalem reads the statement PDF.
-- Money Manager by Realbyte is a manual tracker with no statement import.
+## Benzerleriyle karşılaştırma
+- Ekstrem, giriş istemeden ekstre PDF'i okur. Analizleri ücretli bir eklentidir. Kalemkalem taksitleri gelecek aylara yayar.
+- Ay Sonu ekstre PDF'i okur ve faturalar için Gmail'i de tarar. Kalemkalem internete bağlanmaz.
+- Monay, ekstre analizini $2,99'a, bir planı ayda $9,99'a satar. Kalemkalem Pro tek seferlik bir satın almadır.
+- Bütçe+ ekstre PDF'ini ayda ₺149,99'a okur. Kalemkalem Pro tek seferlik ₺69,99'dur.
+- HesapKitap ayda 5 ekstreyi ücretsiz okur. Kalemkalem buna kartların son ödeme tarihlerini ve birikim alışkanlıklarını ekler.
+- Kredi Kartı Takip, elle yazılan taksitleri ayda ₺69,90'a takip eder. Kalemkalem taksitleri ekstreden okur.
+- Taksit Pusulası ve Sincap elle yazılan taksitleri aylara yayar. Kalemkalem ekstre PDF'ini okur.
+- Realbyte'ın Money Manager'ı ekstre aktarımı olmayan, elle tutulan bir harcama takip uygulamasıdır.
 
-## Requirements
-An iPhone with iOS 26 or later.
+## Gereksinimler
+iOS 26 ya da sonrası yüklü bir iPhone.
 
-## Questions
-**Does Kalemkalem read my bank's statement?**
-Yes for Garanti BBVA, İş Bankası and Yapı Kredi. Kalemkalem is checked with real statements of these three banks.
-For another bank, the reader is built for any layout with text. Review shows whether its lines add up to the statement total.
+## Sorular
+**Kalemkalem bankamın ekstresini okur mu?**
+Garanti BBVA, İş Bankası ve Yapı Kredi için evet. Kalemkalem bu üç bankanın gerçek ekstreleriyle denendi.
+Başka bir banka için okuyucu, metin içeren her düzen için yapıldı. Gözden geçirme adımı, kalemlerin toplamının ekstre toplamını tutup tutmadığını gösterir.
 
-**Does Kalemkalem read my bank account, not only my card?**
-Yes. Import the account's transactions PDF (Hesap Hareketleri). Card payments and transfers between your own accounts are left out, so nothing counts twice.
+**Kalemkalem yalnızca kartımı değil, banka hesabımı da okur mu?**
+Evet. Hesabın hesap hareketleri PDF'ini aktarın. Kart ödemeleri ve kendi hesaplarınız arasındaki transferler eklenmez, böylece hiçbir şey iki kez sayılmaz.
 
-**Does Kalemkalem need my bank login?**
-No. Kalemkalem has no account and no bank connection. You import the PDF your bank sends you.
+**Kalemkalem banka şifremi ister mi?**
+Hayır. Kalemkalem'in hesabı ve banka bağlantısı yoktur. Bankanızın gönderdiği PDF'i siz aktarırsınız.
 
-**Does Kalemkalem show what I owe next month?**
-Yes. Kalemkalem counts each installment in its own month and lists recurring items, so a month that has not started shows what is already owed.
+**Kalemkalem gelecek ay ne ödeyeceğimi gösterir mi?**
+Evet. Kalemkalem her taksiti kendi ayında sayar ve düzenli kalemleri listeler. Henüz başlamamış bir ay, şimdiden borçlu olunan tutarı gösterir.
 
-**Does my statement leave my iPhone?**
-No. Kalemkalem reads the PDF on the iPhone and makes no network request.
+**Ekstre dosyam iPhone'umdan çıkar mı?**
+Hayır. Kalemkalem PDF'i iPhone'da okur ve internete bağlanmaz.
 
-**Can I move my Kalemkalem data to a new iPhone?**
-Yes. An iPhone backup holds the data, so a new iPhone gets it from the backup or from Quick Start. Kalemkalem does not sync between devices.
+**Kalemkalem verilerimi yeni bir iPhone'a taşıyabilir miyim?**
+Evet. Veriler iPhone yedeğinde bulunur. Yeni iPhone onları yedekten ya da Hızlı Başlangıç ile alır. Kalemkalem cihazlar arasında eşzamanlama yapmaz.
 
-**Can I use Kalemkalem with more than one card?**
-Yes. One card is free, and Kalemkalem Pro adds the others, each with its own due date and reminder.
+**Kalemkalem'i birden fazla kartla kullanabilir miyim?**
+Evet. Bir kart ücretsizdir. Kalemkalem Pro diğer kartları ekler, her biri kendi son ödeme tarihi ve hatırlatmasıyla.
 
-## Get it
-The App Store link goes here at launch.
+## İndirin
+App Store bağlantısı çıkışta buraya eklenir.
 
-[Support](https://mustafalpyilmaz.github.io/studio-legal/kalemkalem/support.html) · [Privacy Policy](https://mustafalpyilmaz.github.io/studio-legal/kalemkalem/privacy-policy.html)
+[Destek](support) · [Gizlilik Politikası](privacy-policy)

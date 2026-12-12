@@ -1,0 +1,43 @@
+<!doctype html>
+{%- assign lang = page.lang | default: site.lang -%}
+{%- if page.layout == "product" -%}
+  {%- assign versions = site.pages | where: "layout", "product" | where: "slug", page.slug | sort: "url" -%}
+{%- endif -%}
+<html lang="{{ lang | escape }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>{{ page.title | default: site.title | escape }}</title>
+{%- if page.description %}
+<meta name="description" content="{{ page.description | escape }}">
+{%- endif %}
+<link rel="canonical" href="{{ page.url | absolute_url }}">
+{%- for v in versions %}
+<link rel="alternate" hreflang="{{ v.lang | escape }}" href="{{ v.url | absolute_url }}">
+{%- endfor %}
+<link rel="icon" href="{{ '/assets/favicon.svg' | relative_url }}" type="image/svg+xml">
+<link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}">
+</head>
+<body>
+<header class="top"><div class="wrap{% if page.layout == 'product' %} wide{% endif %}">
+  <a class="brand" href="{{ '/' | relative_url }}">Malpy Studio</a>
+  {%- if versions.size > 1 %}
+  <nav aria-label="Language">
+    {%- for v in versions -%}
+      {%- assign label = site.languages[v.lang].name | default: v.lang -%}
+      {%- if v.url == page.url %}
+    <b lang="{{ v.lang | escape }}" aria-current="page"><span class="long">{{ label | escape }}</span><span class="short">{{ v.lang | upcase | escape }}</span></b>
+      {%- else %}
+    <a lang="{{ v.lang | escape }}" hreflang="{{ v.lang | escape }}" href="{{ v.url | relative_url }}"><span class="long">{{ label | escape }}</span><span class="short">{{ v.lang | upcase | escape }}</span></a>
+      {%- endif -%}
+    {%- endfor %}
+  </nav>
+  {%- endif %}
+</div></header>
+<main class="page"><div class="wrap{% if page.layout == 'product' %} wide{% endif %}">
+{{ content }}
+</div></main>
+<footer class="foot"><div class="wrap"><a href="mailto:hello@malpystudio.com">hello@malpystudio.com</a><span>© 2026 Mustafa Alp Yılmaz</span></div></footer>
+</body>
+</html>

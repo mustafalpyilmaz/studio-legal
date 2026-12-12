@@ -1,0 +1,45 @@
+---
+layout: default
+---
+{%- comment -%}
+The first language's page, /<slug>/, holds the fields both languages share: brand, colour, ink, store and shop.
+Each language's page holds its own phrase, facts and shots. The markdown's H1 becomes the page title, so the hero replaces it.
+publish_legal.sh checks these fields and adds each shot's width and height, and the badge width.
+{%- endcomment -%}
+{%- assign main = site.pages | where: "layout", "product" | where: "slug", page.slug | sort: "url" | first -%}
+{%- assign words = site.languages[page.lang] | default: site.languages.en -%}
+{%- assign icon_path = "/" | append: page.slug | append: "/icon.png" -%}
+{%- assign icon = site.static_files | where: "path", icon_path | first -%}
+{%- assign parts = content | split: "</h1>" -%}
+<div class="product" style="--p:{{ main.colour | escape }};--p-ink:{{ main.ink | escape }}">
+<div class="hero">
+  {%- if icon %}
+  <img src="{{ icon_path | relative_url }}" alt="" width="112" height="112">
+  {%- else %}
+  <div class="tile"></div>
+  {%- endif %}
+  <div>
+    <h1 class="product"><span class="mark">{{ main.brand | escape }}</span>{% if page.phrase %}<span class="phrase">{{ page.phrase | escape }}</span>{% endif %}</h1>
+    {%- if page.facts %}
+    <div class="facts">{% for f in page.facts %}<span>{{ f | escape }}</span>{% endfor %}</div>
+    {%- endif %}
+    {%- if main.store %}
+    <a class="store" href="{{ main.store | escape }}"><img src="{{ '/assets/app-store-badge-' | append: page.lang | append: '.svg' | relative_url }}" alt="{{ words.badge | escape }}" width="{{ page.badge_width | escape }}" height="46"></a>
+    {%- elsif main.shop %}
+    <a class="shop" href="{{ main.shop | escape }}">{{ words.shop | escape }}</a>
+    {%- else %}
+    <p class="later">{{ words.later | escape }}</p>
+    {%- endif %}
+  </div>
+</div>
+{%- if page.shots %}
+<div class="shots">
+  {%- for s in page.shots %}
+  <img src="{{ '/' | append: page.slug | append: '/screens/' | append: page.lang | append: '/' | append: s.file | relative_url | escape }}" alt="{{ s.alt | escape }}" width="{{ s.width | escape }}" height="{{ s.height | escape }}" loading="lazy">
+  {%- endfor %}
+</div>
+{%- endif %}
+<div class="prose">
+{%- if parts.size > 1 %}{{ parts | last }}{% else %}{{ content }}{% endif %}
+</div>
+</div>
