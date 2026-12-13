@@ -75,8 +75,6 @@ Inkhaul is not made by or affiliated with Samsung.
 - Convert.Guru: free. It turns a single .sdocx file into a PDF.
 - Sharing each note through Google Keep or OneNote: free, one note at a time. Handwriting comes through as an image or not at all.
 
-Inkhaul imports hundreds of notes into Apple Notes in one pass, with their dates and one Notes folder per folder of files. Pro is $2.99, paid once.
-
 ## Requirements
 macOS 26 or later, on a Mac with Apple silicon or an Intel processor.
 
