@@ -1,6 +1,6 @@
 ---
 layout: product
-title: Etchfolio
+title: 'Etchfolio: LightBurn file thumbnail viewer for Mac'
 description: Etchfolio is a Mac app that shows LightBurn, SVG, DXF, PDF and AI files
   as thumbnails for laser engravers.
 slug: etchfolio
@@ -13,12 +13,30 @@ colour: "#D9541E"
 ink: "#111111"
 launched: 
 store: 
+phrase: LightBurn file thumbnail viewer for Mac
 facts:
 - Mac, macOS 26 or later
 - Mac App Store
 - Free to browse, unlock $2.99 once
+shots:
+- file: 1-store-library.png
+  alt: A grid of laser design thumbnails
+  width: 1600
+  height: 1000
+- file: 2-catalog-options.png
+  alt: The Make Catalog sheet for a folder
+  width: 1600
+  height: 1000
+- file: 3-large-preview.png
+  alt: A LightBurn design with its layer speeds and power
+  width: 1600
+  height: 1000
+- file: 4-library-folder-dark.png
+  alt: A folder of designs in dark mode
+  width: 1600
+  height: 1000
 ---
-# Etchfolio
+# Etchfolio: LightBurn file thumbnail viewer for Mac
 
 Etchfolio is a Mac app that shows LightBurn, SVG, DXF, PDF and AI files as thumbnails for laser engravers.
 
@@ -50,12 +68,19 @@ LightBurn Software does not make Etchfolio and has no affiliation with it.
 - It does not run on Windows or iPad.
 - It works without an account and has no analytics or ads.
 
+## Compared with
+- LightBurn draws thumbnails of its files on Windows. On a Mac it has no Finder thumbnails, and its staff call that work low priority. Etchfolio shows them free.
+- Embrilliance Thumbnailer shows no price on its page. Its Mac version runs on Intel Macs up to El Capitan and does not read .lbrn files.
+- Valley Oak Customs Design Manager is an invite-only preview for Windows with no price. It reads SVG and DXF but not LightBurn files.
+- Cutfiles Hub is a Mac library of SVG files to download for Cricut. It does not catalog your own .lbrn files.
+- Etchfolio browses free. Pro is a one-time purchase of $2.99 in the US, with no subscription.
+
 ## Requirements
 macOS 26 or later.
 
 ## Questions
 **Can I see LightBurn file thumbnails in Finder on a Mac?**
-Yes. Etchfolio Pro adds Finder icons and Quick Look previews for .lbrn and .lbrn2 files.
+Yes. Etchfolio Pro adds Finder icons and Quick Look previews for .lbrn, .lbrn2 and .dxf files.
 
 **Can I browse a folder of LightBurn files visually on a Mac?**
 Yes, for free. Etchfolio lists the LightBurn files in a folder and its subfolders as a grid of thumbnails.
