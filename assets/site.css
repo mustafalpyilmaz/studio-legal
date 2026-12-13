@@ -83,6 +83,12 @@ h1.doc { font: 700 34px/1.15 var(--font); letter-spacing: -.7px; }
 .prose p > strong:first-child { display: block; }
 .prose a { text-decoration: underline; text-underline-offset: 3px; overflow-wrap: anywhere; }
 .prose blockquote { border-left: 3px solid var(--rule); padding-left: 14px; color: var(--ink-2); margin-top: 12px; }
+/* A table in a how-to page. On a narrow screen it scrolls sideways inside its own box. */
+.prose table { display: block; overflow-x: auto; border-collapse: collapse; margin: 14px 0; }
+.prose th, .prose td { font: 400 16px/1.45 var(--font); text-align: left; vertical-align: top; padding: 9px 20px 9px 0; border-bottom: 1px solid var(--rule); }
+.prose th { font-weight: 600; }
+.prose th:first-child, .prose td:first-child { min-width: 9.5em; }
+.prose ol + p, .prose p + table, .prose table + p { margin-top: 12px; }
 
 @media (max-width: 600px) {
   .wrap { padding: 0 20px; }

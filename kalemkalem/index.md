@@ -121,6 +121,9 @@ Evet. Verileriniz iPhone yedeğinde bulunur; yeni iPhone'a yedekten ya da Hızl�
 **Kalemkalem'i birden fazla kartla kullanabilir miyim?**
 Evet. Bir kart ücretsizdir. Kalemkalem Pro diğer kartları ekler, her biri kendi son ödeme tarihi ve hatırlatmasıyla.
 
+## Rehber
+- [Kredi kartı ekstresi nasıl okunur](ekstre-nasil-okunur): ekstredeki satırlar, asgari ödeme ve faiz.
+
 ## İndirin
 Uygulama yayınlanınca App Store bağlantısı buraya eklenir.
 
