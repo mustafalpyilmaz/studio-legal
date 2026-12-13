@@ -68,7 +68,7 @@ Tek seferlik satın alma. Abonelik yok.
 
 ## Neyle çalışır
 - Metin içeren kredi kartı ekstresi PDF'leri. Okuyucu tek bir bankaya göre yazılmadı.
-- Garanti BBVA, İş Bankası ve Yapı Kredi'nin gerçek ekstreleriyle denendi.
+- Garanti BBVA, İş Bankası, Yapı Kredi, VakıfBank ve DenizBank'ın gerçek ekstreleriyle denendi.
 - Banka hesabı hareketleri PDF'leri. Yapı Kredi ve VakıfBank'ın gerçek PDF'leriyle denendi.
 - Parolalı ekstre PDF'leri.
 - Mail, Dosyalar ya da bir banka uygulamasından paylaşılan PDF'ler.
@@ -94,8 +94,9 @@ iOS 26 ya da sonrası yüklü bir iPhone.
 
 ## Sorular
 **Kalemkalem bankamın ekstresini okur mu?**
-Garanti BBVA, İş Bankası ve Yapı Kredi için evet. Kalemkalem bu üç bankanın gerçek ekstreleriyle denendi.
+Garanti BBVA, İş Bankası, Yapı Kredi, VakıfBank ve DenizBank için evet. Kalemkalem bu beş bankanın gerçek ekstreleriyle denendi.
 Başka bir banka için okuyucu, metin içeren her düzen için yapıldı. Gözden geçirme adımı, kalemlerin toplamının ekstre toplamını tutup tutmadığını gösterir.
+İlk ekstre ücretsizdir. Satın almadan önce kendi bankanızın ekstresini deneyebilirsiniz.
 
 **Kalemkalem yalnızca kartımı değil, banka hesabımı da okur mu?**
 Evet. Hesabın hesap hareketleri PDF'ini aktarın. Kart ödemeleri ve kendi hesaplarınız arasındaki transferler eklenmez, böylece hiçbir şey iki kez sayılmaz.
