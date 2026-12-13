@@ -1,8 +1,8 @@
 ---
 layout: product
 title: 'Kalemkalem: credit card statement (ekstre) expenses for iPhone'
-description: Kalemkalem is an iPhone app that reads a credit card statement PDF and
-  spreads its installments over the coming months, for card holders in Türkiye.
+description: Kalemkalem is an iPhone app that reads a card statement PDF and shows
+  where the money went, by category, for card holders in Türkiye.
 slug: kalemkalem
 lang: en
 phrase: Credit card statement (ekstre) expenses for iPhone
@@ -30,11 +30,10 @@ shots:
 ---
 # Kalemkalem: credit card statement (ekstre) expenses for iPhone
 
-Kalemkalem is an iPhone app that reads a credit card statement PDF and spreads its installments over the coming months, for card holders in Türkiye.
+Kalemkalem is an iPhone app that reads a card statement PDF and shows where the money went, by category, for card holders in Türkiye.
 
-Card holders in Türkiye pay for most purchases in installments (taksit), across several cards.
-A bank app shows one card at a time. In most budget apps the lines and installments are typed by hand.
-Kalemkalem shows one month's money on one page: income, spending, what is left and every line.
+In most budget apps you type every purchase by hand. A bank app shows one card at a time.
+You add your statement (ekstre) to Kalemkalem. The month's income, spending, what is left and every purchase show on one page.
 
 ## What it does
 - Reads a statement PDF (ekstre) on the iPhone and lists its lines for review before they are added.

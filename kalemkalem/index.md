@@ -1,14 +1,14 @@
 ---
 layout: product
 title: 'Kalemkalem: iPhone için kredi kartı ekstresi ve harcama takibi'
-description: Kalemkalem, kredi kartı ekstresi PDF'ini iPhone'da okuyan ve taksitleri
-  gelecek aylara yayan bir iPhone uygulamasıdır.
+description: Kalemkalem, kredi kartı ekstrenizin PDF'ini iPhone'da okur, harcamaları
+  kategorilere ayırır ve ayın gelirini, giderini ve kalanını gösterir.
 slug: kalemkalem
 brand: Kalemkalem
 lang: tr
 kind: iPhone app
-summary: Reads a credit card statement PDF and spreads its installments over the coming
-  months. For card holders in Türkiye.
+summary: Reads a credit card statement PDF, sorts the spending into categories and
+  shows the month. For card holders in Türkiye.
 meta: App Store in Türkiye · Free download, Pro ₺69,99 once
 colour: "#E4F531"
 ink: "#0C0C0C"
@@ -39,11 +39,10 @@ shots:
 ---
 # Kalemkalem: iPhone için kredi kartı ekstresi ve harcama takibi
 
-Kalemkalem, kredi kartı ekstresi PDF'ini iPhone'da okuyan ve taksitleri gelecek aylara yayan bir iPhone uygulamasıdır. Türkiye'deki kart sahipleri için yapıldı.
+Kalemkalem, kredi kartı ekstrenizin PDF'ini iPhone'da okur, harcamaları kategorilere ayırır ve ayın gelirini, giderini ve kalanını gösterir. Türkiye'deki kart sahipleri için yapıldı.
 
-Türkiye'de alışverişlerin çoğu birkaç kartta taksitle ödenir.
-Banka uygulaması bir seferde tek kartı gösterir. Çoğu bütçe uygulamasında kalemler ve taksitler elle yazılır.
-Kalemkalem bir ayın parasını tek sayfada gösterir: gelir, gider, kalan ve her kalem.
+Çoğu bütçe uygulamasında her harcamayı tek tek elle yazarsınız. Banka uygulaması bir seferde tek kartı gösterir.
+Kalemkalem'e ekstrenizi eklersiniz. Ayın geliri, gideri, kalanı ve her harcaması aynı sayfada görünür.
 
 ## Ne yapar
 - Ekstre PDF'ini iPhone'da okur ve kalemleri eklemeden önce listeler.
