@@ -47,7 +47,7 @@ On the Review step, swipe left on the line and tap "Leave out". It moves to "Not
 Card payments, own transfers, cash taken out and lines that are already in Lirava start there.
 
 **Where do I see where my income came from?**
-Open the Month tab and tap In, or tap "Income by category". The month's income is listed by category, then by source.
+Open the Summary tab and tap In, or tap "Income by category". The month's income is listed by category, then by source.
 Each income line has a category, such as Salary or Side income. Tap a source on that page to move all of its lines.
 Add, rename or delete income categories in Settings, under Categories.
 
@@ -56,22 +56,22 @@ Open Settings, then Rules. A rule puts every line with a name in one category, a
 Tap a rule to change its category, or swipe left to delete it. Tap + to add a rule for a name.
 
 **Where do I see a whole year?**
-Open the Month tab and tap "2026, month by month" under the bar of categories. The year shows one bar per month, colored by category.
+Open the Summary tab and tap "2026, month by month" under the categories. The year shows one bar per month, colored by category.
 Tap a bar to read its month's amount. Tap a category to see its own year and the names that took the most.
 The year needs Lirava Pro.
 
 **Where do I see which day I spend the most?**
-Open the Month tab and tap "Spending stats". The page covers the 12 months that end with the month shown.
+Open the Summary tab and tap "Spending stats". The page covers the 12 months that end with the month shown.
 It names the weekday with the most out, the largest day and line, and the names that took the most.
 Rent and other recurring items are left out. The page needs 20 expense lines and Lirava Pro.
 
 **How do I import an Excel file?**
-Open the Month tab, tap the gear, then tap "Import from Excel". The import needs Lirava Pro.
+Open the Summary tab, tap the gear, then tap "Import from Excel". The import needs Lirava Pro.
 The file must be in Lirava's template. "Share the empty template" on that sheet gives you the template for free.
 Review shows what the file adds before anything is added, and leaves out a row that is already in the app.
 
 **How do I restore my purchase?**
-Open the Month tab, tap the gear, then tap "Restore purchase". The Lirava Pro sheet has the same button.
+Open the Summary tab, tap the gear, then tap "Restore purchase". The Lirava Pro sheet has the same button.
 Use the same Apple Account you bought with.
 
 **How do I get a refund?**
