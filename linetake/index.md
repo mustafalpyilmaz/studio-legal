@@ -14,6 +14,23 @@ ink: "#111111"
 launched: 
 store: 
 phrase: Voice over recorder for Mac
+shots:
+- file: 1-session-recording.png
+  alt: A script line recording, with the timer, level meter and its WAV file name
+  width: 1600
+  height: 1000
+- file: 2-import-columns.png
+  alt: The setup sheet that names each file from the script's ID and Character columns
+  width: 1600
+  height: 1000
+- file: 3-session-takes.png
+  alt: Three takes of one line, with one take picked and one marked as clipped
+  width: 1600
+  height: 1000
+- file: 4-session-handsfree.png
+  alt: Hands-free mode waiting for speech to start the next take
+  width: 1600
+  height: 1000
 facts:
 - Mac, macOS 26 or later
 - Mac App Store
