@@ -1,40 +1,53 @@
 ---
 layout: default
 title: Malpy Studio
-description: Software made in Türkiye by Mustafa Alp Yılmaz.
+description: Malpy Studio products, with support and privacy pages.
 ---
 {%- comment -%}
 A product is listed once its first language's page has a store or shop link. Pages without one stay published but unlisted.
 publish_legal.sh refuses a store or shop link without a launched date, so every listed product sorts by date, newest first.
+A card shows the first of the product page's shots. Without shots, the card has no picture.
 {%- endcomment -%}
 {%- assign pages = site.pages | where: "layout", "product" | sort: "launched", "last" | reverse -%}
 {%- capture rows -%}
 {%- for p in pages -%}
   {%- assign depth = p.url | split: "/" | size -%}
   {%- if depth == 2 and p.store or depth == 2 and p.shop -%}
+  {%- assign words = site.languages[p.lang] | default: site.languages.en -%}
   {%- assign icon_path = "/" | append: p.slug | append: "/icon.png" -%}
-  {%- assign icon = site.static_files | where: "path", icon_path | first %}
-<a class="prod" href="{{ p.url | relative_url }}" style="--p:{{ p.colour | escape }};--p-ink:{{ p.ink | escape }}">
-  {%- if icon %}
-  <img src="{{ icon_path | relative_url }}" alt="" width="72" height="72">
-  {%- else %}
-  <div class="tile"></div>
-  {%- endif %}
-  <div>
-    <h3 class="name"><span class="mark">{{ p.brand | escape }}</span></h3>
-    <div class="what">{{ p.summary | escape }}</div>
-    <div class="meta">{{ p.kind | escape }} · {{ p.meta | escape }}</div>
+  {%- assign icon = site.static_files | where: "path", icon_path | first -%}
+  {%- assign shot = p.shots | first %}
+<article class="card{% unless shot %} plain{% endunless %}" lang="{{ p.lang | escape }}" style="--p:{{ p.colour | escape }}">
+  <div class="txt">
+    {%- if icon %}
+    <img class="ic" src="{{ icon_path | relative_url }}" alt="" width="88" height="88">
+    {%- else %}
+    <div class="ic tile"></div>
+    {%- endif %}
+    <h2>{{ p.brand | escape }}</h2>
+    <p class="what">{{ p.summary | escape }}</p>
+    <p class="meta">{{ p.kind | escape }} · {{ p.meta | escape }}</p>
+    <div class="btns">
+      {%- if p.store %}
+      <a class="btn" href="{{ p.store | escape }}">{{ words.view | escape }}</a>
+      {%- else %}
+      <a class="btn" href="{{ p.shop | escape }}">{{ words.shop | escape }}</a>
+      {%- endif %}
+      <a class="more" href="{{ p.url | relative_url }}">{{ words.details | escape }} →</a>
+    </div>
   </div>
-  <span class="go">Details →</span>
-</a>
+  {%- if shot %}
+  <img class="shot" src="{{ '/' | append: p.slug | append: '/screens/' | append: p.lang | append: '/' | append: shot.file | relative_url | escape }}" alt="{{ shot.alt | escape }}" width="{{ shot.width | escape }}" height="{{ shot.height | escape }}">
+  {%- endif %}
+</article>
   {%- endif -%}
 {%- endfor -%}
 {%- endcapture -%}
-<h1 class="studio">Malpy Studio</h1>
-<p class="lede">Software made in Türkiye by Mustafa Alp Yılmaz.</p>
-<h2 class="label">Products</h2>
+<h1 class="studio" id="products">Products</h1>
 {%- if rows == "" %}
-<p class="empty">No products on sale yet.</p>
+<p class="empty">The first app goes on sale soon. Write to <a href="mailto:hello@malpystudio.com">hello@malpystudio.com</a> to hear when.</p>
 {%- else %}
+<div class="cards">
 {{ rows }}
+</div>
 {%- endif %}

@@ -20,10 +20,12 @@
 <link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}">
 </head>
 <body>
-<header class="top"><div class="wrap{% if page.layout == 'product' %} wide{% endif %}">
-  <a class="brand" href="{{ '/' | relative_url }}">Malpy Studio</a>
+<header class="top"><div class="wrap{% if page.layout == 'product' %} wide{% elsif page.url == '/' %} home{% endif %}">
+  <a class="brand" href="{{ '/' | relative_url }}"><svg viewBox="0 0 32 32" width="26" height="26" aria-hidden="true"><rect width="32" height="32" rx="7" fill="currentColor"/><path d="M8 24V8h3.2L16 16.4 20.8 8H24v16h-3.2V14l-4 7h-1.6l-4-7v10z" fill="var(--paper)"/></svg>Malpy Studio</a>
+  <div class="navs">
+  <nav aria-label="Site"><a href="{{ '/#products' | relative_url }}">Products</a><a href="mailto:hello@malpystudio.com">Contact</a></nav>
   {%- if versions.size > 1 %}
-  <nav aria-label="Language">
+  <nav aria-label="Language" class="langs">
     {%- for v in versions -%}
       {%- assign label = site.languages[v.lang].name | default: v.lang -%}
       {%- if v.url == page.url %}
@@ -34,10 +36,11 @@
     {%- endfor %}
   </nav>
   {%- endif %}
+  </div>
 </div></header>
-<main class="page"><div class="wrap{% if page.layout == 'product' %} wide{% endif %}">
+<main class="page"><div class="wrap{% if page.layout == 'product' %} wide{% elsif page.url == '/' %} home{% endif %}">
 {{ content }}
 </div></main>
-<footer class="foot"><div class="wrap"><a href="mailto:hello@malpystudio.com">hello@malpystudio.com</a><span>© 2026 Mustafa Alp Yılmaz</span></div></footer>
+<footer class="foot"><div class="wrap{% if page.url == '/' %} home{% endif %}"><a href="mailto:hello@malpystudio.com">hello@malpystudio.com</a><span>© 2026 Mustafa Alp Yılmaz</span></div></footer>
 </body>
 </html>

@@ -26,8 +26,12 @@ languages:
     badge: App Store'dan indirin
     later: App Store bağlantısı çıkışta buraya eklenir.
     shop: Mağazadan satın alın
+    view: App Store'da görün
+    details: Ayrıntılar
   en:
     name: English
     badge: Download on the App Store
     later: The App Store link goes here at launch.
     shop: Buy from the shop
+    view: View on the App Store
+    details: Details

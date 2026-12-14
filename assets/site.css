@@ -1,15 +1,15 @@
-/* malpystudio.com. Neutral ink on paper. A product's colour appears only on its name mark. System fonts only. */
+/* malpystudio.com. Neutral ink on warm paper. A product's colour tints its home card and its name mark. System fonts only. */
 :root {
-  --paper: #FFFFFF;
+  --paper: #FAF9F6;
   --ink: #111111;
   --ink-2: #5F5F5F;  /* 6.4:1 on paper */
-  --rule: #E4E4E4;
-  --fill: #F4F4F4;
+  --rule: #E6E3DC;
+  --fill: #FFFFFF;
   --font: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
   color-scheme: light dark;
 }
 @media (prefers-color-scheme: dark) {
-  :root { --paper: #111111; --ink: #EDEDED; --ink-2: #A3A3A3; --rule: #2B2B2B; --fill: #1C1C1C; }  /* ink-2: 7.4:1 */
+  :root { --paper: #111111; --ink: #EDEDED; --ink-2: #A3A3A3; --rule: #2B2B2B; --fill: #1A1A1A; }  /* ink-2: 7.4:1 */
 }
 * { box-sizing: border-box; margin: 0; padding: 0; }
 html { background: var(--paper); }
@@ -19,10 +19,15 @@ a { color: inherit; }
 img { max-width: 100%; }
 .wrap { width: 100%; max-width: 720px; margin: 0 auto; padding: 0 40px; }
 .wrap.wide { max-width: 860px; }
+.wrap.home { max-width: 1280px; padding: 0 72px; }
 .top { border-bottom: 1px solid var(--rule); }
-.top .wrap { display: flex; justify-content: space-between; align-items: center; height: 64px; }
-.brand { font: 700 17px/1 var(--font); letter-spacing: -.2px; text-decoration: none; }
-.top nav { display: flex; gap: 18px; font: 400 15px/1 var(--font); color: var(--ink-2); }
+.top:has(.home) { border-bottom: 0; }
+.top .wrap { display: flex; justify-content: space-between; align-items: center; gap: 16px; height: 72px; }
+.brand { display: flex; align-items: center; gap: 10px; font: 700 18px/1 var(--font); letter-spacing: -.2px; text-decoration: none; white-space: nowrap; }
+.brand svg { display: block; flex: none; }
+.navs { display: flex; gap: 26px; }
+.top nav { display: flex; gap: 26px; font: 400 15px/1 var(--font); color: var(--ink-2); }
+.top nav.langs { padding-left: 26px; border-left: 1px solid var(--rule); gap: 18px; }
 .top nav a { text-decoration: none; }
 /* A 44 px hit area around small links. Padding and an equal negative margin keep the layout still. */
 .top nav a, .top nav b { display: inline-block; padding: 15px 9px; margin: -15px -9px; }
@@ -31,22 +36,29 @@ img { max-width: 100%; }
 main.page { flex: 1; padding: 56px 0 72px; }
 
 /* Home */
-h1.studio { font: 700 44px/1.05 var(--font); letter-spacing: -1.2px; }
+h1.studio { font: 700 64px/1.04 var(--font); letter-spacing: -2.2px; }
 .lede { font: 400 19px/1.45 var(--font); color: var(--ink-2); margin-top: 14px; }
 .lede a { text-decoration: underline; text-underline-offset: 3px; text-decoration-color: var(--rule); color: var(--ink); }
-.label { font: 600 13px/1 var(--font); letter-spacing: .5px; text-transform: uppercase; color: var(--ink-2);
-  margin-top: 56px; padding-bottom: 12px; border-bottom: 1px solid var(--ink); }
-.empty { font: 400 16px/1.45 var(--font); color: var(--ink-2); padding: 22px 0; border-bottom: 1px solid var(--rule); }
-.prod { display: grid; grid-template-columns: 72px 1fr auto; gap: 20px; align-items: center; padding: 22px 0;
-  border-bottom: 1px solid var(--rule); text-decoration: none; }
-.prod img, .prod .tile { width: 72px; height: 72px; border-radius: 16px; display: block; }
+.empty { font: 400 19px/1.45 var(--font); color: var(--ink-2); margin-top: 28px; }
+.empty a { color: var(--ink); text-underline-offset: 3px; }
 .tile { background: var(--p); }
 .mark { background: var(--p); color: var(--p-ink); padding: 0 .2em; margin-left: -.2em;
   -webkit-box-decoration-break: clone; box-decoration-break: clone; }
-.prod .name { font: 650 21px/1.25 var(--font); letter-spacing: -.3px; }
-.prod .what { font: 400 16px/1.45 var(--font); margin-top: 4px; }
-.prod .meta { font: 400 14px/1.4 var(--font); color: var(--ink-2); margin-top: 6px; }
-.prod .go { font: 400 15px/1 var(--font); color: var(--ink-2); white-space: nowrap; }
+.cards { display: grid; gap: 28px; margin-top: 40px; }
+/* One card per product. The product colour tints the card at 12%, so dark text stays readable in both looks. */
+.card { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); gap: 40px; align-items: center;
+  border-radius: 28px; padding: 44px 0 0 44px; overflow: hidden;
+  background: color-mix(in srgb, var(--p) 12%, var(--fill)); border: 1px solid color-mix(in srgb, var(--p) 22%, var(--rule)); }
+.card.plain { grid-template-columns: minmax(0, 1fr); padding-right: 44px; }
+.card .txt { padding-bottom: 44px; }
+.card .ic { width: 88px; height: 88px; display: block; border-radius: 20px; }
+.card h2 { font: 700 34px/1.1 var(--font); letter-spacing: -.7px; margin-top: 18px; }
+.card .what { font: 400 18px/1.45 var(--font); margin-top: 10px; max-width: 34em; }
+.card .meta { font: 400 15px/1.45 var(--font); color: var(--ink-2); margin-top: 12px; }
+.btns { display: flex; flex-wrap: wrap; gap: 12px 18px; align-items: center; margin-top: 24px; }
+.btn { background: var(--ink); color: var(--paper); border-radius: 999px; padding: 15px 22px; font: 600 15px/1 var(--font); text-decoration: none; }
+.more { font: 500 15px/1 var(--font); text-decoration: none; padding: 15px 6px; }
+.card .shot { align-self: end; display: block; width: 100%; height: auto; border-radius: 12px 0 0 0; box-shadow: 0 10px 40px rgba(0, 0, 0, .18); }
 .foot { border-top: 1px solid var(--rule); padding: 22px 0 30px; font: 400 14px/1.5 var(--font); color: var(--ink-2); }
 .foot .wrap { display: flex; gap: 8px 20px; flex-wrap: wrap; }
 .foot a { text-decoration: none; }
@@ -92,17 +104,23 @@ h1.doc { font: 700 34px/1.15 var(--font); letter-spacing: -.7px; }
 
 @media (max-width: 600px) {
   .wrap { padding: 0 20px; }
-  .top .wrap { height: 52px; }
+  .wrap.home { padding: 0 20px; }
+  .top .wrap { height: 56px; }
+  .navs, .top nav { gap: 18px; }
+  .top nav.langs { padding-left: 18px; }
   .long { display: none; }
   .short { display: inline; }
   main.page { padding: 32px 0 44px; }
-  h1.studio { font-size: 34px; letter-spacing: -.8px; }
-  .lede { font-size: 17px; }
-  .label { margin-top: 40px; }
-  .prod { grid-template-columns: 56px 1fr; gap: 14px; align-items: start; padding: 18px 0; }
-  .prod img, .prod .tile { width: 56px; height: 56px; border-radius: 13px; }
-  .prod .name { font-size: 19px; }
-  .prod .go { display: none; }
+  h1.studio { font-size: 38px; letter-spacing: -1.2px; }
+  .lede, .empty { font-size: 17px; }
+  .cards { margin-top: 28px; gap: 20px; }
+  .card { grid-template-columns: minmax(0, 1fr); gap: 24px; padding: 28px 0 0 24px; border-radius: 24px; }
+  .card.plain { padding-right: 24px; }
+  .card .txt { padding: 0 24px 0 0; }
+  .card.plain .txt { padding: 0 0 28px; }
+  .card .ic { width: 72px; height: 72px; border-radius: 16px; }
+  .card h2 { font-size: 28px; }
+  .card .what { font-size: 17px; }
   .hero { grid-template-columns: 1fr; gap: 18px; }
   .hero img, .hero .tile { width: 80px; height: 80px; border-radius: 18px; }
   h1.product { font-size: 32px; letter-spacing: -.6px; }
