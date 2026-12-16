@@ -53,7 +53,7 @@ Lirava'ya ekstrenizi eklersiniz. Ayın geliri, gideri, kalanı ve her harcaması
 - Bankanızdan aldığınız hesap hareketleri PDF'ini de okur: banka kartı harcamaları, gelen ve giden para.
 - Yapay zekâ kullanmaz. PDF iPhone'unuzda okunur, hiçbir yere gönderilmez.
 - Ekstrede olmayan bir harcamayı ya da geliri elle eklersiniz. Maaşı, kirayı ve abonelikleri bir kez girersiniz; her ay kendiliğinden eklenir.
-- Her kartın hesap kesim gününü, son ödeme tarihini ve borcunu gösterir. İsterseniz son ödeme tarihinden önce hatırlatır.
+- Her kartın hesap kesim gününü, son ödeme tarihini ve borcunu gösterir.
 - 6 taksitli bir alışverişi 6 aya yazar. Gelecek ayın sayfası borcu şimdiden gösterir.
 - Evden öğle yemeği gibi alışkanlıkların ayda ve yılda ne kadar biriktirdiğini sayar.
 - Kayıtlarınızın hepsini bir Excel dosyasına aktarır.
@@ -62,6 +62,7 @@ Lirava'ya ekstrenizi eklersiniz. Ayın geliri, gideri, kalanı ve her harcaması
 Ücretsiz sürümde bir kart, bir banka hesabı ve bir ekstre var. Elle eklediğiniz harcamalar, düzenli kalemler ve iki birikim alışkanlığı da ücretsiz.
 Pro'yu bir kez alırsınız, abonelik yok. Şunları ekler:
 - İlkinden sonraki her ekstre, her kart ve her banka hesabı.
+- Her kart için son ödeme tarihinden önce hatırlatma.
 - Yıl: her ayın harcaması kategori kategori; her kategorinin 12 ayı ve en çok harcadığınız yerler.
 - Harcama istatistikleri: en çok harcadığınız hafta günü, en pahalı gününüz, en çok para bıraktığınız yerler.
 - Gelecek taksitler: önümüzdeki her ay, kart kart ve toplamda borcunuz.
@@ -119,7 +120,7 @@ Hayır. Lirava PDF'i iPhone'unuzda okur ve hiçbir yere göndermez.
 Evet. Verileriniz iPhone yedeğinde bulunur; yeni iPhone'a yedekten ya da Hızlı Başlangıç ile geçer. Lirava cihazlar arasında eşzamanlama yapmaz.
 
 **Lirava'yı birden fazla kartla kullanabilir miyim?**
-Evet. Bir kart ücretsizdir. Lirava Pro diğer kartları ekler, her biri kendi son ödeme tarihi ve hatırlatmasıyla.
+Evet. Bir kart ücretsizdir. Lirava Pro diğer kartları ekler, her biri kendi son ödeme tarihiyle. Son ödeme tarihinden önce hatırlatma da Pro ile gelir.
 
 ## Rehber
 - [Kredi kartı ekstresi nasıl okunur](ekstre-nasil-okunur): ekstredeki satırlar, asgari ödeme ve faiz.

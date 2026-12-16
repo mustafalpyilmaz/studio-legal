@@ -45,7 +45,7 @@ An Excel file you import is read on your iPhone. The app keeps the rows it adds 
 Purchases are processed by Apple. We do not receive your payment details. Apple's privacy policy applies to purchases: https://www.apple.com/legal/privacy/
 
 ## Permissions
-Notifications: the app asks when you turn on "Remind me" for a card. It uses them for card payment reminders only.
+Notifications: the app asks when you turn on "Remind me" for a card, which needs Lirava Pro. It uses them for card payment reminders only.
 The reminders are scheduled on your iPhone. The app works without them.
 
 ## Third parties
