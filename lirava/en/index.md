@@ -45,7 +45,7 @@ You add your statement (ekstre) to Lirava. The month's income, spending, what is
 - Uses no AI. The PDF is read on your iPhone and sent nowhere.
 - You add by hand what is not on a statement. Enter salary, rent and subscriptions once, and they come back each month.
 - Shows each card's statement day, due date and what you owe.
-- Counts a purchase in 6 installments in 6 months, so next month's page already shows what is owed.
+- Counts a purchase in 6 installments in 6 months. With Pro, next month's page already shows the installments owed.
 - Counts what savings habits keep, such as lunch from home, per month and per year.
 - Exports all your records as an Excel file.
 
@@ -55,7 +55,7 @@ You buy Pro once, for ₺69,99 in Türkiye, with no subscription. It adds:
 - Every statement after the first, and every card and bank account after the first.
 - A reminder before each card's due date.
 - The year: each month's spending by category, and each category's year.
-- Spending stats: the weekday you spend most, your most expensive day and the shops that took the most.
+- Spending stats: the weekday you spend most, your most expensive day and the shop that took the most.
 - Installments ahead: what you owe in each coming month, per card and in total.
 - More than two habits, and a savings goal.
 - Excel import: a file in Lirava's template adds your earlier purchases, cards and categories.
@@ -102,7 +102,7 @@ Yes. Import the account's transactions PDF (Hesap Hareketleri). Card payments an
 No. Lirava connects to no bank and asks for no account. You add the PDF your bank sends you.
 
 **Does Lirava show what I owe next month?**
-Yes. Lirava counts each installment in its own month and lists recurring items, so a month that has not started shows what is already owed.
+Yes. A month that has not started shows its recurring items. With Lirava Pro, it also shows each installment that falls in that month.
 
 **Does my statement leave my iPhone?**
 No. Lirava reads the PDF on your iPhone and sends it nowhere.

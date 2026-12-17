@@ -54,7 +54,7 @@ Lirava'ya ekstrenizi eklersiniz. Ayın geliri, gideri, kalanı ve her harcaması
 - Yapay zekâ kullanmaz. PDF iPhone'unuzda okunur, hiçbir yere gönderilmez.
 - Ekstrede olmayan bir harcamayı ya da geliri elle eklersiniz. Maaşı, kirayı ve abonelikleri bir kez girersiniz; her ay kendiliğinden eklenir.
 - Her kartın hesap kesim gününü, son ödeme tarihini ve borcunu gösterir.
-- 6 taksitli bir alışverişi 6 aya yazar. Gelecek ayın sayfası borcu şimdiden gösterir.
+- 6 taksitli bir alışverişi 6 aya yazar. Pro ile gelecek ayın sayfası taksit borcunu şimdiden gösterir.
 - Evden öğle yemeği gibi alışkanlıkların ayda ve yılda ne kadar biriktirdiğini sayar.
 - Kayıtlarınızın hepsini bir Excel dosyasına aktarır.
 
@@ -64,7 +64,7 @@ Pro'yu bir kez alırsınız, abonelik yok. Şunları ekler:
 - İlkinden sonraki her ekstre, her kart ve her banka hesabı.
 - Her kart için son ödeme tarihinden önce hatırlatma.
 - Yıl: her ayın harcaması kategori kategori; her kategorinin 12 ayı ve en çok harcadığınız yerler.
-- Harcama istatistikleri: en çok harcadığınız hafta günü, en pahalı gününüz, en çok para bıraktığınız yerler.
+- Harcama istatistikleri: en çok harcadığınız hafta günü, en pahalı gününüz, en çok para bıraktığınız yer.
 - Gelecek taksitler: önümüzdeki her ay, kart kart ve toplamda borcunuz.
 - İkiden fazla alışkanlık ve birikim hedefi.
 - Excel'den içe aktarma: Lirava şablonundaki bir dosya eski harcamalarınızı, kartlarınızı ve kategorilerinizi ekler.
@@ -111,7 +111,7 @@ Evet. Hesabın hesap hareketleri PDF'ini aktarın. Kart ödemeleri ve kendi hesa
 Hayır. Lirava bankanıza bağlanmaz ve üyelik istemez. Bankanızın gönderdiği PDF'i siz eklersiniz.
 
 **Lirava gelecek ay ne ödeyeceğimi gösterir mi?**
-Evet. Lirava her taksiti kendi ayında sayar ve düzenli kalemleri listeler. Henüz başlamamış bir ay, şimdiden borçlu olunan tutarı gösterir.
+Evet. Henüz başlamamış bir ay, o aya düşen düzenli kalemleri gösterir. Lirava Pro, her taksiti kendi ayında sayar ve o ayın taksit borcunu da gösterir.
 
 **Ekstre dosyam iPhone'umdan çıkar mı?**
 Hayır. Lirava PDF'i iPhone'unuzda okur ve hiçbir yere göndermez.

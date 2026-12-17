@@ -62,7 +62,7 @@ The year needs Lirava Pro.
 
 **Where do I see which day I spend the most?**
 Open the Summary tab and tap "Spending stats". The page covers the 12 months that end with the month shown.
-It names the weekday with the most out, the largest day and line, and the names that took the most.
+It names the weekday with the most out, the largest day and line, and the top name by amount and by visits.
 Rent and other recurring items are left out. The page needs 20 expense lines and Lirava Pro.
 
 **How do I import an Excel file?**
