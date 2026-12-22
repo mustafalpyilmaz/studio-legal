@@ -40,7 +40,7 @@ shots:
 
 Etchfolio is a Mac app that shows LightBurn, SVG, DXF, PDF and AI files as thumbnails for laser engravers.
 
-In Finder on a Mac, every LightBurn and DXF file has the same plain icon. To find a design, you open one file after another in LightBurn. LightBurn draws thumbnails on Windows, but not on a Mac.
+With LightBurn 2.2 on a Mac, Finder gives every LightBurn file the same icon. DXF files get a plain one too. To find a design, you open one file after another. LightBurn 2.2 draws thumbnails on Windows only.
 
 ## What it does
 - Thumbnails of the LightBurn (.lbrn, .lbrn2), SVG, DXF, PDF and AI files in the folders you add, subfolders included. Free.
@@ -63,15 +63,18 @@ LightBurn Software does not make Etchfolio and has no affiliation with it.
 
 ## What it does not do
 - It does not edit or save design files. It only reads them.
-- It does not draw text or hatches in DXF files.
+- It does not draw text or hatches in DXF files, and it cannot read binary DXF files.
 - A LightBurn file saved without a preview image shows a placeholder. Save it once in LightBurn to add one.
 - It does not run on Windows or iPad.
 - It works without an account and has no analytics or ads.
 
 ## Compared with
-- LightBurn draws thumbnails of its files on Windows. On a Mac it has no Finder thumbnails, and its staff call that work low priority. Etchfolio shows them free.
-- Embrilliance Thumbnailer shows no price on its page. Its Mac version runs on Intel Macs up to El Capitan and does not read .lbrn files.
-- Valley Oak Customs Design Manager is an invite-only preview for Windows with no price. It reads SVG and DXF but not LightBurn files.
+- LightBurn 2.2 draws thumbnails of its files on Windows, not on a Mac. The notes of the 2.3 public beta list a thumbnail preview for macOS. Etchfolio also shows SVG, DXF, PDF and AI files, in one grid across your folders.
+- LBRN Quick Look costs $1.99. It adds Finder icons and Space-bar previews with layer settings for .lbrn and .lbrn2 files. Its page lists no DXF files, no grid of your folders and no printed catalog.
+- MakersPreview costs $4.99. It adds Finder thumbnails and Quick Look for .lbrn2, xTool and 3D printing files. Its page lists no .lbrn, SVG, DXF, PDF or AI files.
+- MakerLook ($3.99) adds Quick Look for DXF, xTool and 3D printing files, and DXF Viewer ($1.99) covers DXF only. Neither page lists LightBurn files.
+- Embrilliance Thumbnailer costs $39. It shows files for cutting machines, such as .studio and .fcm, and does not list .lbrn or DXF.
+- Valley Oak Customs Design Manager is a private preview for Windows. It reads SVG and DXF but does not list LightBurn files.
 - Cutfiles Hub is a Mac library of SVG files to download for Cricut. It does not catalog your own .lbrn files.
 - Etchfolio browses free. Pro is a one-time purchase of $2.99 in the US, with no subscription.
 
