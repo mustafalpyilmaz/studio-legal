@@ -9,7 +9,7 @@ product: true
 ---
 # Linetake Privacy Policy
 
-Last updated: 2026-10-30
+Last updated: 2026-12-23
 
 Linetake ("the app") is made by Mustafa Alp Yılmaz.
 
@@ -17,7 +17,8 @@ Linetake ("the app") is made by Mustafa Alp Yılmaz.
 We collect no personal data. We run no server, and nothing you record or open in the app reaches us.
 
 ## Microphone
-Linetake asks to use the microphone. While a session window is in front, it reads the input to show its level. It records only while you record a take, or when hands-free mode hears your voice.
+Linetake asks to use the microphone. While a session window is in front, it reads the input to show its level. While hands-free mode is on, it also listens when another window or app is in front.
+It records only while you record a take, or when hands-free mode hears your voice.
 The audio is written as WAV files to the folder you choose for each script. It is never sent anywhere.
 
 ## Your scripts and takes
@@ -25,7 +26,7 @@ Linetake reads the script files you open: CSV, TSV, TXT, Excel and Word. It does
 Takes are saved in the folder you choose, next to the script or anywhere you pick. Linetake keeps a link to the script and the folder, so a script opens again after a restart.
 
 ## Data on your Mac
-Linetake keeps its settings, your recent scripts and each take's number, length and date on your Mac.
+Linetake keeps its settings, your recent scripts and each take's file name, number, length, date and clipped flag on your Mac.
 Deleting the app and its data removes them. Your WAV files stay in their folders until you delete them.
 
 ## Purchases

@@ -23,10 +23,10 @@ Open System Settings > Privacy & Security > Microphone and turn on Linetake. mac
 CSV, TSV and TXT files, the first sheet of an Excel file, and the first table of a Word file. Linetake reads the header row as column names and skips rows with no line text. Save a Numbers file or a Google Sheet as CSV or Excel first.
 
 **Where are my takes?**
-In the folder you chose when you set up the script. File > Show Folder in Finder opens it. With Pro, older takes sit in its "Other takes" folder.
+In the folder you chose when you set up the script. File > Show Folder in Finder shows it. With Pro, older takes sit in its "Other takes" folder.
 
 **I moved the folder. Are my takes lost?**
-No. The session window asks for the folder again. Choose it, and Linetake reads the takes that are in it.
+No. Linetake finds a folder you moved or renamed on the same disk when you open the script again. If the session window asks for the folder, choose it. Linetake reads the takes that are in it.
 
 **How do I get a refund?**
 Refunds are handled by Apple: https://reportaproblem.apple.com
