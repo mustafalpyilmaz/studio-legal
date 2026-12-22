@@ -11,7 +11,7 @@ sitemap: false
 Everyone in the group answers the same short prompt, such as "name a pizza topping", and guesses what each friend will say.
 You score when nobody guessed your answer, and when you guess a friend's answer right.
 
-This app is not built yet. It would cost $19.99 a year for the whole group, or $39.99 once.
+This app is not built yet. It would cost $3.99 a year for the whole group, or $7.99 once.
 
 [Tell me when it is ready](mailto:hello@malpystudio.com?subject=Predictable)
 

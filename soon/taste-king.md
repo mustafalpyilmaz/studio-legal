@@ -11,7 +11,7 @@ sitemap: false
 Type any category, then pass the phone: each friend bids from a $20 budget on picks they type. A cover hides the bids between turns.
 The lineups flip up, everyone votes blind on the best one, and a season table counts each Friday's crown.
 
-This app is not built yet. It will cost $14.99 a year, or $29.99 once.
+This app is not built yet. It will cost $2.99 a year, or $5.99 once.
 
 [Tell me when it is ready](mailto:hello@malpystudio.com?subject=Taste%20King)
 
