@@ -79,6 +79,7 @@ Inkhaul is not made by or affiliated with Samsung.
 - It skips locked notes. Unlock them in Samsung Notes first.
 - It does not read old S Note (.spd), S Memo (.snb) or Smart Switch backup files.
 - It does not turn handwriting into text. Handwritten pages arrive as pictures.
+- It does not put voice recordings in a PDF. The PDF names each recording. Markdown export saves the audio as a file.
 - It does not change your Samsung Notes files. It only reads them.
 
 ## Compared with
