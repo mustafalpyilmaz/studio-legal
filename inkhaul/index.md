@@ -37,7 +37,7 @@ facts:
 
 Inkhaul is a Mac app that moves Samsung Notes into Apple Notes in bulk for people switching from a Galaxy to an iPhone.
 
-Samsung Notes files (.sdocx) do not open on a Mac or an iPhone. Samsung shares each note as its own file. Its other share options turn handwriting into a flat PDF or drop it. Copying years of notes into Apple Notes by hand takes one copy and paste per note.
+No Apple app opens Samsung Notes files (.sdocx). Samsung shares each note as its own file. Its other share options turn handwriting into a flat PDF or drop it. Copying years of notes into Apple Notes by hand takes one copy and paste per note.
 
 ## How to move Samsung Notes to your iPhone
 You need the Galaxy phone or tablet that has the notes, and a Mac. Inkhaul runs on the Mac, not on the iPhone.
@@ -50,7 +50,7 @@ On the Galaxy:
 On the Mac:
 1. Open drive.google.com, select the files and download them. Drive gives you one .zip file.
 2. Drop the .zip on the Inkhaul window. Inkhaul lists every note by folder with a preview.
-3. Click Import to Apple Notes, then Choose Folder… and pick where the import files go.
+3. Click Import to Apple Notes, then Choose Folder… and pick where the import files go. Without Pro, if you check more notes than you have free, a sheet first offers the purchase or an import of your free notes.
 4. Click Open Notes. Apple Notes asks to import the notes.
 
 On the iPhone, sign in to iCloud with the Mac's Apple Account and turn on Notes in iCloud settings. The notes then appear in the Notes app.
@@ -85,7 +85,7 @@ Inkhaul is not made by or affiliated with Samsung.
 - Wondershare MobileTrans: $59.99 a year or $79.99 once at list price on the Mac. Its Samsung Notes guide does not say the notes land in Apple Notes.
 - Coolmuster Mobile Transfer: $26 a year or $36 for life. Its own Samsung Notes guide lists only manual methods, such as email and Google Keep.
 - Inkport: free and open source, in a browser. It opens many notes at once and saves them as one ZIP of Markdown and PDF files. Apple Notes on macOS 26 can import Markdown files with File > Import Markdown.
-- unstuckfile.com: opening notes and saving one as a PDF is free. Converting many at once needs its Pro, $2.99 for 24 hours or $9.90 for 7 days. Its page names no import into Apple Notes.
+- unstuckfile.com: opening notes and saving one as a PDF is free. Converting many at once needs its Pro, $2.99 for 24 hours, $9.90 for 7 days or $99 once. Its page names no import into Apple Notes.
 - SDOCX Converter Lite: a free Mac app that turns many notes into PDF files. It has no Apple developer certificate, so macOS can warn before it opens.
 - Obsidian Importer: a free plugin that imports Samsung Notes into Obsidian, not Apple Notes.
 - The sdocx web viewer by twangodev: free and open source. It saves one note at a time as SVG, PNG or PDF, with no Apple Notes import.
