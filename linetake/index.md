@@ -53,7 +53,7 @@ E-learning, IVR and animation clients send scripts with hundreds of lines and wa
 - Free for the first 20 lines of every script. Recording a line again moves its old take to the Trash.
 - Linetake Pro, a one-time purchase of $4.99 in the US, adds:
   - Every line of any script, with no cap.
-  - Each replaced take kept in an "Other takes" folder. Deliver picks the take that carries the line's file name.
+  - Each replaced take kept in an "Other takes" folder. The window lists the 9 newest, and Deliver picks the one that carries the line's file name.
   - Hands-free mode: a take starts when you speak and stops after the silence you set.
   - A delivery sheet: a CSV with one row per line, giving its file name, line, direction, length, take, date and a clipped flag.
 
@@ -94,7 +94,7 @@ Yes. In Linetake, each take saves as its own WAV, named for its line.
 Yes. Linetake records each line as its own take, so each WAV is already cut and named. It does not split a recording made in another app.
 
 **Can I keep several takes of a line?**
-Yes, with Linetake Pro. Each replaced take stays in an "Other takes" folder, and Deliver picks the one that carries the line's name.
+Yes, with Linetake Pro. Each replaced take stays in an "Other takes" folder. Deliver picks which of the 9 newest carries the line's name.
 
 **Do I need a subscription?**
 No. Linetake is free for the first 20 lines of every script. Pro is a one-time purchase of $4.99 in the US.

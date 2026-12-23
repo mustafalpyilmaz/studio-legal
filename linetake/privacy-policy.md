@@ -26,7 +26,8 @@ Linetake reads the script files you open: CSV, TSV, TXT, Excel and Word. It does
 Takes are saved in the folder you choose, next to the script or anywhere you pick. Linetake keeps a link to the script and the folder, so a script opens again after a restart.
 
 ## Data on your Mac
-Linetake keeps its settings, your recent scripts and each take's file name, number, length, date and clipped flag on your Mac.
+On your Mac, Linetake keeps its settings, the name and setup of each script you set up, and each line's file name.
+For each take it also keeps the number, length, date and clipped flag.
 Deleting the app and its data removes them. Your WAV files stay in their folders until you delete them.
 
 ## Purchases
