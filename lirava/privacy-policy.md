@@ -9,7 +9,7 @@ product: true
 ---
 # Lirava Privacy Policy
 
-Last updated: 2026-12-10
+Last updated: 2026-12-23
 
 Lirava ("the app") is made by Mustafa Alp Yılmaz.
 
@@ -34,7 +34,7 @@ It keeps the last 4 digits of the account's IBAN, to find the account at the nex
 The PDF prints the account holder's name. The app reads it to leave out transfers between the holder's own accounts, and does not keep it.
 
 ## Data on your device
-The app keeps your lines, cards, bank accounts, categories, recurring items, savings habits and your goal on your iPhone.
+The app keeps your lines, cards, bank accounts, categories, rules, recurring items, savings habits and your goal on your iPhone.
 It also keeps the reminder time. Deleting the app removes all of it from your iPhone.
 If you back up your iPhone, the backup holds this data too, in your iCloud or on your computer. We cannot read a backup.
 

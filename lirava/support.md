@@ -21,8 +21,11 @@ It cannot read a scan or a photo of a statement. If a PDF is not readable, the a
 
 **Can Lirava read my bank account's transactions?**
 Yes. Import the account's transactions PDF (Hesap Hareketleri) the same way as a card statement.
-Debit card spending and money sent become expenses. Money in becomes income, and each line counts in the month of its date.
-Card payments, transfers between your own accounts, cash taken out and fund trades are left out, so nothing counts twice.
+Debit card spending and money sent become expenses. Money in becomes income.
+
+Each line counts in the month of its date, except a salary paid in a month's first 7 days. That salary counts in the month before.
+Card payments, transfers between your own accounts and cash taken out are left out, so nothing counts twice.
+Loan payouts, fund trades and transfers to or from a broker are left out too.
 
 The reader is checked with real account statements of Yapı Kredi and VakıfBank.
 The first import makes the account. Rename it in Settings, under Accounts. A second account needs Lirava Pro.
@@ -44,7 +47,7 @@ A line in "Other" has a name the app does not know. Your pick also goes to that 
 
 **How do I leave a line out?**
 On the Review step, swipe left on the line and tap "Leave out". It moves to "Not added".
-Card payments, own transfers, cash taken out and lines that are already in Lirava start there.
+Card payments, own transfers, cash taken out, loans, investments and lines that are already in Lirava start there.
 
 **Where do I see where my income came from?**
 Open the Summary tab and tap In, or tap "Income by category". The month's income is listed by category, then by source.

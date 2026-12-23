@@ -33,7 +33,7 @@ shots:
 Lirava is an iPhone app that reads a card statement PDF and shows where the money went, by category, for card holders in Türkiye.
 
 In most budget apps you type every purchase by hand. A bank app shows one card at a time.
-You add your statement (ekstre) to Lirava. The month's income, spending, what is left and every purchase show on one page.
+You add your statement (ekstre) to Lirava. The month's income, spending, what is left and what you spent in each category show on one page.
 
 ## What it does
 - Reads your statement PDF (ekstre). You do not type each purchase by hand.

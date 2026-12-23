@@ -42,7 +42,7 @@ shots:
 Lirava, kredi kartı ekstrenizin PDF'ini okur ve paranızın nereye gittiğini kategori kategori gösterir. Türkiye'deki kart sahipleri için yapıldı.
 
 Çoğu bütçe uygulamasında her harcamayı tek tek elle yazarsınız. Banka uygulaması bir seferde tek kartı gösterir.
-Lirava'ya ekstrenizi eklersiniz. Ayın geliri, gideri, kalanı ve her harcaması aynı sayfada görünür.
+Lirava'ya ekstrenizi eklersiniz. Ayın geliri, gideri, kalanı ve her kategoriye harcadığınız para aynı sayfada görünür.
 
 ## Ne yapar
 - Ekstre PDF'inizi okur. Harcamaları tek tek elle yazmazsınız.
