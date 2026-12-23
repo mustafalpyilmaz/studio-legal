@@ -8,7 +8,7 @@ brand: Etchfolio
 lang: en
 kind: Mac app
 summary: Shows LightBurn, SVG, DXF, PDF and AI files as thumbnails. For laser engravers.
-meta: Mac App Store · Free to browse, unlock $2.99 once
+meta: Mac App Store · Free to browse, Pro is $2.99 once
 colour: "#D9541E"
 ink: "#111111"
 launched: 
@@ -17,7 +17,7 @@ phrase: LightBurn file thumbnail viewer for Mac
 facts:
 - Mac, macOS 26 or later
 - Mac App Store
-- Free to browse, unlock $2.99 once
+- Free to browse, Pro is $2.99 once
 shots:
 - file: 1-store-library.png
   alt: A grid of laser design thumbnails

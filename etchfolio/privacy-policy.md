@@ -9,7 +9,7 @@ product: true
 ---
 # Etchfolio Privacy Policy
 
-Last updated: 2026-11-01
+Last updated: 2026-12-23
 
 Etchfolio ("the app") is made by Mustafa Alp Yılmaz.
 
@@ -23,8 +23,11 @@ To show thumbnails, it keeps a thumbnail image of each design file in its own ca
 Removing a folder from Etchfolio removes it from the list. The files stay on disk.
 
 A PDF catalog is saved only where you choose in the save panel.
-The folder list, the preview cache and your view settings stay on your Mac. Deleting the app removes them.
+The folder list, the preview cache and your view settings stay on your Mac.
 For the App Store rating prompt, it also counts app launches and opened designs there, and keeps the date of the first launch.
+
+macOS keeps this data after you delete the app. To remove it, delete the app, then open `~/Library/Containers` in Finder.
+Delete the folder named `com.mustafalpyilmaz.etchfolio` there. Finder can show it as Etchfolio.
 
 ## Purchases
 Purchases are processed by Apple. We do not receive your payment details. Apple's privacy policy applies to purchases: https://www.apple.com/legal/privacy/
