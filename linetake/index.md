@@ -40,7 +40,7 @@ facts:
 
 Linetake is a voice over recorder for Mac that records a script line by line, one named WAV per line, for voice actors.
 
-E-learning, IVR and animation clients send scripts with hundreds of lines and want each line as its own file, named to their spec. Audio editors can split a long take at markers, but every name is still typed by hand. One voice actor with 216 tracks asked how to name them from a spreadsheet, and the answer was that the editor cannot do it.
+E-learning, IVR and animation clients send scripts with hundreds of lines and want each line as its own file, named to their spec. Audio editors can split a long take at markers, but you type each name or paste the names into an exported marker file. One voice actor with 216 tracks asked how to name them from a spreadsheet, and the answer was that the editor cannot do it.
 
 ## What it does
 - Opens the client's script as CSV, TSV or TXT, the first sheet of an Excel file, or the first table of a Word file. Each row is one line.
@@ -74,8 +74,8 @@ Linetake is not made by or affiliated with Microsoft or Google.
 
 ## Compared with
 - Adobe Audition, $22.99 a month: batch tools add prefixes, suffixes and numbers, but cannot name tracks from a list.
-- TwistedWave, $79.90: splits a recording at markers, and you type each name.
-- Audacity, free: exports one file per label, but you place and type every label.
+- TwistedWave, $9.99 a month: splits a recording at markers, and you type each name.
+- Audacity, free: exports one file per label, but you place every label, then type its name or edit an exported label file.
 - A Better Finder Rename, $29.95: renames files from a spreadsheet, but does not record or match takes to lines.
 - voXover and Word2WAV: script recorders for voice actors that are no longer kept up to date.
 - Linetake, free for the first 20 lines of each script or $4.99 once: records each line and names its file from the script.
