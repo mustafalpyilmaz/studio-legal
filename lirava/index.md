@@ -32,10 +32,6 @@ shots:
   alt: Kartlar ve taksitler
   width: 460
   height: 1000
-- file: 4-stats-filled.png
-  alt: Harcama istatistikleri
-  width: 460
-  height: 1000
 ---
 # Lirava: iPhone için kredi kartı ekstresi ve harcama takibi
 
@@ -47,11 +43,10 @@ Lirava'ya ekstrenizi eklersiniz. Ayın geliri, gideri, kalanı ve her kategoriye
 ## Ne yapar
 - Ekstre PDF'inizi okur. Harcamaları tek tek elle yazmazsınız.
 - Harcamaları işyerinin adına bakarak 19 kategoriye ayırır: market, akaryakıt, yeme içme, kişisel bakım.
-  Türkiye'deki 1.300'den fazla zinciri ve işyeri türünü tanır.
 - Ayın gelirini, giderini ve kalanını gösterir. Giderinizi kategori kategori görürsünüz.
 - Eklemeden önce listeyi gösterir ve toplamı ekstrenizdeki toplamla karşılaştırır.
 - Bankanızdan aldığınız hesap hareketleri PDF'ini de okur: banka kartı harcamaları, gelen ve giden para.
-- Yapay zekâ kullanmaz. PDF iPhone'unuzda okunur, hiçbir yere gönderilmez.
+- PDF iPhone'unuzda okunur, hiçbir yere gönderilmez.
 - Ekstrede olmayan bir harcamayı ya da geliri elle eklersiniz. Maaşı, kirayı ve abonelikleri bir kez girersiniz; her ay kendiliğinden eklenir.
 - Her kartın hesap kesim gününü, son ödeme tarihini ve borcunu gösterir.
 - 6 taksitli bir alışverişi 6 aya yazar. Pro ile gelecek ayın sayfası taksit borcunu şimdiden gösterir.

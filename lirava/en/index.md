@@ -23,10 +23,6 @@ shots:
   alt: Cards and installments
   width: 460
   height: 1000
-- file: 4-stats-filled.png
-  alt: Spending stats
-  width: 460
-  height: 1000
 ---
 # Lirava: credit card statement (ekstre) expenses for iPhone
 
@@ -38,11 +34,10 @@ You add your statement (ekstre) to Lirava. The month's income, spending, what is
 ## What it does
 - Reads your statement PDF (ekstre). You do not type each purchase by hand.
 - Sorts each purchase by its shop's name into 19 categories, such as groceries, fuel, eating out and personal care.
-  It knows over 1,300 Turkish chains and trades.
 - Shows the month's income, spending and what is left. You see your spending category by category.
 - Shows the list before anything is added, and checks its sum against your statement's total.
 - Reads your bank account's transactions PDF (Hesap Hareketleri) too: debit card spending, money in and money sent.
-- Uses no AI. The PDF is read on your iPhone and sent nowhere.
+- The PDF is read on your iPhone and sent nowhere.
 - You add by hand what is not on a statement. Enter salary, rent and subscriptions once, and they come back each month.
 - Shows each card's statement day, due date and what you owe.
 - Counts a purchase in 6 installments in 6 months. With Pro, next month's page already shows the installments owed.
