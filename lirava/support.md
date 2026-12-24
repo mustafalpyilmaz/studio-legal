@@ -50,7 +50,7 @@ On the Review step, swipe left on the line and tap "Leave out". It moves to "Not
 Card payments, own transfers, cash taken out, loans, investments and lines that are already in Lirava start there.
 
 **Where do I see where my income came from?**
-Open the Summary tab and tap In, or tap "Income by category". The month's income is listed by category, then by source.
+On the Summary tab, tap a month in the graph, then tap In. The month's income is listed by category, then by source.
 Each income line has a category, such as Salary or Side income. Tap a source on that page to move all of its lines.
 Add, rename or delete income categories in Settings, under Categories.
 
@@ -58,13 +58,12 @@ Add, rename or delete income categories in Settings, under Categories.
 Open Settings, then Rules. A rule puts every line with a name in one category, and wins over Lirava's own words.
 Tap a rule to change its category, or swipe left to delete it. Tap + to add a rule for a name.
 
-**Where do I see a whole year?**
-Open the Summary tab and tap "2026, month by month" under the categories. The year shows one bar per month, colored by category.
-Tap a bar to read its month's amount. Tap a category to see its own year and the names that took the most.
-The year needs Lirava Pro.
+**How do I go back to an earlier month?**
+The Summary tab opens on your last 12 months. Drag its graph to go back, and tap a month to open it. Tap a category to see its own months and the names that took the most.
+The graph is free. A category's own months need Lirava Pro.
 
 **Where do I see which day I spend the most?**
-Open the Summary tab and tap "Spending stats". The page covers the 12 months that end with the month shown.
+Open the Summary tab and tap "Spending stats", the last row. The page covers the 12 months the graph shows.
 It names the weekday with the most out, the largest day and line, and the top name by amount and by visits.
 Rent and other recurring items are left out. The page needs 20 expense lines and Lirava Pro.
 
