@@ -60,7 +60,7 @@ Pro'yu bir kez alırsınız, abonelik yok. Şunları ekler:
 - Her kart için son ödeme tarihinden önce hatırlatma.
 - Her kategorinin ayları ve en çok harcadığınız yerler, harcama istatistikleriyle.
 - Harcama istatistikleri: en çok harcadığınız hafta günü, en pahalı gününüz, en çok para bıraktığınız yer.
-- Gelecek taksitler: önümüzdeki her ay, kart kart ve toplamda borcunuz.
+- Gelecek taksitler: önümüzdeki her ay ne ödeyeceğiniz ve toplam borcunuz.
 - İkiden fazla alışkanlık ve birikim hedefi.
 - Excel'den içe aktarma: Lirava şablonundaki bir dosya eski harcamalarınızı, kartlarınızı ve kategorilerinizi ekler.
 

@@ -51,7 +51,7 @@ You buy Pro once, for ₺69,99 in Türkiye, with no subscription. It adds:
 - A reminder before each card's due date.
 - Each category's months and the places that took the most, with spending stats.
 - Spending stats: the weekday you spend most, your most expensive day and the shop that took the most.
-- Installments ahead: what you owe in each coming month, per card and in total.
+- Installments ahead: what you owe in each coming month, and in total.
 - More than two habits, and a savings goal.
 - Excel import: a file in Lirava's template adds your earlier purchases, cards and categories.
 
