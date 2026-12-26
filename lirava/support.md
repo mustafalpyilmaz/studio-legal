@@ -65,7 +65,9 @@ The graph is free. A category's own months need Lirava Pro.
 **Where do I see which day I spend the most?**
 Open the Summary tab and tap "Spending stats", the last row. The page covers the 12 months the graph shows.
 It names the weekday with the most out, the largest day and line, and the top name by amount and by visits.
-Rent and other recurring items are left out. The page needs 20 expense lines and Lirava Pro.
+
+Recurring items, such as a rent you set to repeat each month, are left out. A rent read from an account's PDF counts.
+The page needs 20 expense lines and Lirava Pro.
 
 **How do I import an Excel file?**
 Open the Summary tab, tap the gear, then tap "Import from Excel". The import needs Lirava Pro.
