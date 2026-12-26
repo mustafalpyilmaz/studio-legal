@@ -100,4 +100,6 @@ No. Etchfolio reads design files and never writes to them. A PDF catalog is save
 ## Get it
 Etchfolio is coming to the Mac App Store. The store link goes here at launch.
 
+[Email this link to my Mac](mailto:?subject=Etchfolio%20for%20Mac&body=https://malpystudio.com/etchfolio/)
+
 [Support](support) · [Privacy Policy](privacy-policy)
