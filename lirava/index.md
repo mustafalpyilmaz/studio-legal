@@ -58,7 +58,7 @@ Lirava'ya ekstrenizi eklersiniz. Ayın geliri, gideri, kalanı ve her kategoriye
 Pro'yu bir kez alırsınız, abonelik yok. Şunları ekler:
 - İlkinden sonraki her ekstre, her kart ve her banka hesabı.
 - Her kart için son ödeme tarihinden önce hatırlatma.
-- Her kategorinin ayları ve en çok harcadığınız yerler, harcama istatistikleriyle.
+- Her kategorinin ayları ve en çok harcadığınız yerler.
 - Harcama istatistikleri: en çok harcadığınız hafta günü, en pahalı gününüz, en çok para bıraktığınız yer.
 - Gelecek taksitler: önümüzdeki her ay ne ödeyeceğiniz ve toplam borcunuz.
 - İkiden fazla alışkanlık ve birikim hedefi.

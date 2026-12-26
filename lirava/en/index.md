@@ -49,7 +49,7 @@ One card, one bank account and one statement are free. So are the purchases you 
 You buy Pro once, for ₺69,99 in Türkiye, with no subscription. It adds:
 - Every statement after the first, and every card and bank account after the first.
 - A reminder before each card's due date.
-- Each category's months and the places that took the most, with spending stats.
+- Each category's months and the places that took the most.
 - Spending stats: the weekday you spend most, your most expensive day and the shop that took the most.
 - Installments ahead: what you owe in each coming month, and in total.
 - More than two habits, and a savings goal.

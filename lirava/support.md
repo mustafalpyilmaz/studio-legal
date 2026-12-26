@@ -37,7 +37,7 @@ The app uses it once to open the file and does not store it.
 **What does "Check: Differs" mean?**
 On the Review step, the app adds up the lines it found and compares the sum with the statement total.
 "Matches" means the two are equal. "Differs" shows both sums, so you can see how far apart they are.
-If it differs, compare the list with your PDF before you tap "Add lines".
+If it differs, compare the list with your PDF before you tap the "Add" button at the bottom.
 
 For an account statement, the check follows each row's balance from the one before it. "Differs" names the day where a row may be missing.
 
